@@ -1,0 +1,2246 @@
+[
+  {
+    "seed": 0,
+    "task": "binary",
+    "tag": "reference",
+    "sizes": {
+      "train": 1028134,
+      "val": 342718,
+      "test": 342719
+    },
+    "train_family_counts": {
+      "BENIGN": 862485,
+      "DoS": 102817,
+      "DDoS": 57073,
+      "BruteForce": 4171,
+      "PortScan": 1004,
+      "Bot": 443,
+      "WebAttack": 114,
+      "Infiltration": 20,
+      "Heartbleed": 7
+    },
+    "test_family_counts": {
+      "BENIGN": 287502,
+      "DoS": 34272,
+      "DDoS": 19025,
+      "BruteForce": 1391,
+      "PortScan": 335,
+      "Bot": 148,
+      "WebAttack": 38,
+      "Infiltration": 6,
+      "Heartbleed": 2
+    },
+    "models": {
+      "lightgbm": {
+        "train_seconds": 53.11022738199972,
+        "train_peak_rss_delta_mb": 264.109375,
+        "model_size_mb": 2.7013683319091797,
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "subsample": 0.8,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "n_jobs": 8,
+          "verbose": -1
+        },
+        "test": {
+          "precision": 0.999547240885959,
+          "recall": 0.999547240885959,
+          "f1": 0.999547240885959,
+          "macro_f1": 0.9997301424845653,
+          "fpr": 8.695591682840467e-05,
+          "tp": 55192,
+          "fp": 25,
+          "tn": 287477,
+          "fn": 25,
+          "roc_auc": 0.9999930275581477,
+          "pr_auc": 0.9999736150475862
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 287502,
+            "flagged_rate": 8.695591682840467e-05
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.9864864864864865
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 0.9992810927390366
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 0.9999708216619981
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.9492537313432836
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.9210526315789473
+          }
+        }
+      },
+      "knn": {
+        "train_seconds": 0.050536241000372684,
+        "train_peak_rss_delta_mb": 0.00390625,
+        "model_size_mb": 24.41452980041504,
+        "params": {
+          "n_neighbors": 5,
+          "n_reference": 100000,
+          "n_jobs": 8
+        },
+        "threshold_rule": "val benign FPR=0.01",
+        "threshold": 2.534461736679077,
+        "test": {
+          "precision": 0.9339572987940228,
+          "recall": 0.7391383088541572,
+          "f1": 0.8252052246350439,
+          "macro_f1": 0.8978631822535175,
+          "fpr": 0.010038191038671035,
+          "tp": 40813,
+          "fp": 2886,
+          "tn": 284616,
+          "fn": 14404,
+          "roc_auc": 0.9932715047306412,
+          "pr_auc": 0.9340930941461218
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 287502,
+            "flagged_rate": 0.010038191038671035
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.06756756756756757
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 0.9978432782171099
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 0.5876809056956116
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.6686567164179105
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.47368421052631576
+          }
+        }
+      }
+    },
+    "train_test_hash_overlap": 0,
+    "preprocessing": {
+      "n_in": 77,
+      "n_out": 64,
+      "dropped_constant": [],
+      "dropped_correlated": [
+        "Total Bwd packets",
+        "Total Length of Bwd Packet",
+        "Fwd IAT Total",
+        "Fwd IAT Max",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Bwd Packet/Bulk Avg",
+        "Idle Max"
+      ],
+      "features": [
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Length of Fwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Bwd URG Flags",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Min"
+      ],
+      "scaled": false
+    },
+    "hybrid": {
+      "classifier": "lightgbm",
+      "anomaly": "knn",
+      "added_fpr_budget": 0.01,
+      "tau_a": 2.5332236289978027,
+      "val_fpr": 0.010076451642075534,
+      "matched_threshold": 6.607824633772503e-07,
+      "test": {
+        "precision": 0.9498408328314549,
+        "recall": 0.9996921238024521,
+        "f1": 0.9741291074012636,
+        "macro_f1": 0.9845020914995711,
+        "fpr": 0.010139059902191985,
+        "tp": 55200,
+        "fp": 2915,
+        "tn": 284587,
+        "fn": 17,
+        "roc_auc": 0.9998236681975243,
+        "pr_auc": 0.9996373534500802
+      },
+      "per_family_flagged": {
+        "BENIGN": {
+          "n": 287502,
+          "flagged_rate": 0.010139059902191985
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 0.9864864864864865
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 1.0
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 34272,
+          "flagged_rate": 1.0
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 0.8333333333333334
+        },
+        "PortScan": {
+          "n": 335,
+          "flagged_rate": 0.9671641791044776
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.9210526315789473
+        }
+      },
+      "control_classifier_matched_fpr": {
+        "test": {
+          "precision": 0.9507335721173715,
+          "recall": 0.9998913378126302,
+          "f1": 0.9746930416898375,
+          "macro_f1": 0.9848410546114725,
+          "fpr": 0.00995123512184263,
+          "tp": 55211,
+          "fp": 2861,
+          "tn": 284641,
+          "fn": 6,
+          "roc_auc": 0.9999930275581477,
+          "pr_auc": 0.9999736150475862
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 287502,
+            "flagged_rate": 0.00995123512184263
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.9864864864864865
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 1.0
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.9880597014925373
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 1.0
+          }
+        }
+      },
+      "latency_additive_estimate": null
+    },
+    "variant": "reference",
+    "prepare": {
+      "attempted_policy": "benign",
+      "deduplicate": true,
+      "include_port": false,
+      "drop_negative_duration": true
+    },
+    "split_kind": "group",
+    "n_rows": 1713571
+  },
+  {
+    "seed": 0,
+    "task": "binary",
+    "tag": "naive_no_dedup",
+    "sizes": {
+      "train": 1260469,
+      "val": 420157,
+      "test": 420157
+    },
+    "train_family_counts": {
+      "BENIGN": 1000083,
+      "DoS": 103067,
+      "PortScan": 95491,
+      "DDoS": 57073,
+      "BruteForce": 4171,
+      "Bot": 443,
+      "WebAttack": 114,
+      "Infiltration": 20,
+      "Heartbleed": 7
+    },
+    "test_family_counts": {
+      "BENIGN": 333361,
+      "DoS": 34356,
+      "PortScan": 31830,
+      "DDoS": 19025,
+      "BruteForce": 1391,
+      "Bot": 148,
+      "WebAttack": 38,
+      "Infiltration": 6,
+      "Heartbleed": 2
+    },
+    "models": {
+      "lightgbm": {
+        "train_seconds": 56.98849489300119,
+        "train_peak_rss_delta_mb": 212.21875,
+        "model_size_mb": 2.694949150085449,
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "subsample": 0.8,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "n_jobs": 8,
+          "verbose": -1
+        },
+        "test": {
+          "precision": 0.9848011087058608,
+          "recall": 0.990621687635375,
+          "f1": 0.9877028230091038,
+          "macro_f1": 0.9922445583998956,
+          "fpr": 0.003980669604422833,
+          "tp": 85982,
+          "fp": 1327,
+          "tn": 332034,
+          "fn": 814,
+          "roc_auc": 0.9998358450917453,
+          "pr_auc": 0.999334178413679
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 333361,
+            "flagged_rate": 0.003980669604422833
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.9932432432432432
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34356,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 0.5
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 31830,
+            "flagged_rate": 0.9746151429469054
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.9210526315789473
+          }
+        }
+      },
+      "knn": {
+        "train_seconds": 0.050522534002084285,
+        "train_peak_rss_delta_mb": 0.00390625,
+        "model_size_mb": 23.65159034729004,
+        "params": {
+          "n_neighbors": 5,
+          "n_reference": 100000,
+          "n_jobs": 8
+        },
+        "threshold_rule": "val benign FPR=0.01",
+        "threshold": 2.4487740993499756,
+        "test": {
+          "precision": 0.926106561148431,
+          "recall": 0.4638001751232776,
+          "f1": 0.618067923601302,
+          "macro_f1": 0.7739998092761808,
+          "fpr": 0.009635200278376894,
+          "tp": 40256,
+          "fp": 3212,
+          "tn": 330149,
+          "fn": 46540,
+          "roc_auc": 0.8323901323780337,
+          "pr_auc": 0.7517927171339016
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 333361,
+            "flagged_rate": 0.009635200278376894
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.07432432432432433
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 0.9935298346513299
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34356,
+            "flagged_rate": 0.5697112585865642
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 1.0
+          },
+          "PortScan": {
+            "n": 31830,
+            "flagged_rate": 0.007540056550424128
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.4473684210526316
+          }
+        }
+      }
+    },
+    "train_test_hash_overlap": 25738,
+    "preprocessing": {
+      "n_in": 77,
+      "n_out": 62,
+      "dropped_constant": [
+        "Bwd URG Flags"
+      ],
+      "dropped_correlated": [
+        "Total Bwd packets",
+        "Total Length of Bwd Packet",
+        "Fwd IAT Total",
+        "Fwd IAT Max",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "PSH Flag Count",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Bwd Packet/Bulk Avg",
+        "Idle Max"
+      ],
+      "features": [
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Length of Fwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Min"
+      ],
+      "scaled": false
+    },
+    "hybrid": {
+      "classifier": "lightgbm",
+      "anomaly": "knn",
+      "added_fpr_budget": 0.01,
+      "tau_a": 2.4487740993499756,
+      "val_fpr": 0.013828810722277884,
+      "matched_threshold": 3.398952568241795e-05,
+      "test": {
+        "precision": 0.9498812482739575,
+        "recall": 0.9906908152449422,
+        "f1": 0.9698569261396,
+        "macro_f1": 0.9808975004502851,
+        "fpr": 0.013609870380758397,
+        "tp": 85988,
+        "fp": 4537,
+        "tn": 328824,
+        "fn": 808,
+        "roc_auc": 0.9829798368578351,
+        "pr_auc": 0.9669968506345247
+      },
+      "per_family_flagged": {
+        "BENIGN": {
+          "n": 333361,
+          "flagged_rate": 0.013609870380758397
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 0.9932432432432432
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 1.0
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 34356,
+          "flagged_rate": 1.0
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 1.0
+        },
+        "PortScan": {
+          "n": 31830,
+          "flagged_rate": 0.9747093936537857
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.9473684210526315
+        }
+      },
+      "control_classifier_matched_fpr": {
+        "test": {
+          "precision": 0.9500005472794737,
+          "recall": 0.9999654361952164,
+          "f1": 0.9743428548976465,
+          "macro_f1": 0.983719829111873,
+          "fpr": 0.01370286266239902,
+          "tp": 86793,
+          "fp": 4568,
+          "tn": 328793,
+          "fn": 3,
+          "roc_auc": 0.9998358450917453,
+          "pr_auc": 0.999334178413679
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 333361,
+            "flagged_rate": 0.01370286266239902
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 1.0
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34356,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 1.0
+          },
+          "PortScan": {
+            "n": 31830,
+            "flagged_rate": 0.9999057492931197
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 1.0
+          }
+        }
+      },
+      "latency_additive_estimate": null
+    },
+    "variant": "naive_no_dedup",
+    "prepare": {
+      "attempted_policy": "benign",
+      "deduplicate": false,
+      "include_port": false,
+      "drop_negative_duration": true
+    },
+    "split_kind": "naive",
+    "n_rows": 2100783
+  },
+  {
+    "seed": 0,
+    "task": "binary",
+    "tag": "dedup_naive_split",
+    "sizes": {
+      "train": 1028142,
+      "val": 342714,
+      "test": 342715
+    },
+    "train_family_counts": {
+      "BENIGN": 862493,
+      "DoS": 102817,
+      "DDoS": 57074,
+      "BruteForce": 4172,
+      "PortScan": 1004,
+      "Bot": 442,
+      "WebAttack": 114,
+      "Infiltration": 19,
+      "Heartbleed": 7
+    },
+    "test_family_counts": {
+      "BENIGN": 287498,
+      "DoS": 34272,
+      "DDoS": 19025,
+      "BruteForce": 1391,
+      "PortScan": 335,
+      "Bot": 148,
+      "WebAttack": 38,
+      "Infiltration": 6,
+      "Heartbleed": 2
+    },
+    "models": {
+      "lightgbm": {
+        "train_seconds": 47.885872173999815,
+        "train_peak_rss_delta_mb": 102.02734375,
+        "model_size_mb": 2.697699546813965,
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "subsample": 0.8,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "n_jobs": 8,
+          "verbose": -1
+        },
+        "test": {
+          "precision": 0.9996196823442056,
+          "recall": 0.9996196823442056,
+          "f1": 0.9996196823442056,
+          "macro_f1": 0.9997733191789063,
+          "fpr": 7.304398639294882e-05,
+          "tp": 55196,
+          "fp": 21,
+          "tn": 287477,
+          "fn": 21,
+          "roc_auc": 0.9999997259804039,
+          "pr_auc": 0.9999986147267877
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 287498,
+            "flagged_rate": 7.304398639294882e-05
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.9932432432432432
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 0.9999124649859944
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.9582089552238806
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.9473684210526315
+          }
+        }
+      },
+      "knn": {
+        "train_seconds": 0.05058186599853798,
+        "train_peak_rss_delta_mb": 0.00390625,
+        "model_size_mb": 24.03306007385254,
+        "params": {
+          "n_neighbors": 5,
+          "n_reference": 100000,
+          "n_jobs": 8
+        },
+        "threshold_rule": "val benign FPR=0.01",
+        "threshold": 2.5424540042877197,
+        "test": {
+          "precision": 0.93345315452325,
+          "recall": 0.7336508683919807,
+          "f1": 0.8215788673122749,
+          "macro_f1": 0.8957974855975501,
+          "fpr": 0.010045287271563627,
+          "tp": 40510,
+          "fp": 2888,
+          "tn": 284610,
+          "fn": 14707,
+          "roc_auc": 0.9931824604811745,
+          "pr_auc": 0.9356920258226692
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 287498,
+            "flagged_rate": 0.010045287271563627
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.04054054054054054
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 0.9985621854780733
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 0.579014939309057
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.6626865671641791
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.4473684210526316
+          }
+        }
+      }
+    },
+    "train_test_hash_overlap": 18,
+    "preprocessing": {
+      "n_in": 77,
+      "n_out": 63,
+      "dropped_constant": [
+        "Bwd URG Flags"
+      ],
+      "dropped_correlated": [
+        "Total Bwd packets",
+        "Total Length of Bwd Packet",
+        "Fwd IAT Total",
+        "Fwd IAT Max",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Bwd Packet/Bulk Avg",
+        "Idle Max"
+      ],
+      "features": [
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Length of Fwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Min"
+      ],
+      "scaled": false
+    },
+    "hybrid": {
+      "classifier": "lightgbm",
+      "anomaly": "knn",
+      "added_fpr_budget": 0.01,
+      "tau_a": 2.542059898376465,
+      "val_fpr": 0.010066156981961614,
+      "matched_threshold": 1.4672754236466752e-06,
+      "test": {
+        "precision": 0.9499733259908104,
+        "recall": 0.9997283445315754,
+        "f1": 0.9742159786809735,
+        "macro_f1": 0.9845542578511072,
+        "fpr": 0.010111374687823915,
+        "tp": 55202,
+        "fp": 2907,
+        "tn": 284591,
+        "fn": 15,
+        "roc_auc": 0.9999029247155035,
+        "pr_auc": 0.99977665251369
+      },
+      "per_family_flagged": {
+        "BENIGN": {
+          "n": 287498,
+          "flagged_rate": 0.010111374687823915
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 0.9932432432432432
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 1.0
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 34272,
+          "flagged_rate": 0.9999708216619981
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 0.8333333333333334
+        },
+        "PortScan": {
+          "n": 335,
+          "flagged_rate": 0.9671641791044776
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.9736842105263158
+        }
+      },
+      "control_classifier_matched_fpr": {
+        "test": {
+          "precision": 0.9513939143319894,
+          "recall": 1.0,
+          "f1": 0.9750916074345504,
+          "macro_f1": 0.9850806488258521,
+          "fpr": 0.009812242172119458,
+          "tp": 55217,
+          "fp": 2821,
+          "tn": 284677,
+          "fn": 0,
+          "roc_auc": 0.9999997259804039,
+          "pr_auc": 0.9999986147267877
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 287498,
+            "flagged_rate": 0.009812242172119458
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 1.0
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 1.0
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 1.0
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 1.0
+          }
+        }
+      },
+      "latency_additive_estimate": null
+    },
+    "variant": "dedup_naive_split",
+    "prepare": {
+      "attempted_policy": "benign",
+      "deduplicate": true,
+      "include_port": false,
+      "drop_negative_duration": true
+    },
+    "split_kind": "naive",
+    "n_rows": 1713571
+  },
+  {
+    "seed": 0,
+    "task": "binary",
+    "tag": "attempted_drop",
+    "sizes": {
+      "train": 1023503,
+      "val": 341172,
+      "test": 341176
+    },
+    "train_family_counts": {
+      "BENIGN": 857854,
+      "DoS": 102817,
+      "DDoS": 57073,
+      "BruteForce": 4171,
+      "PortScan": 1004,
+      "Bot": 443,
+      "WebAttack": 114,
+      "Infiltration": 20,
+      "Heartbleed": 7
+    },
+    "test_family_counts": {
+      "BENIGN": 285959,
+      "DoS": 34272,
+      "DDoS": 19025,
+      "BruteForce": 1391,
+      "PortScan": 335,
+      "Bot": 148,
+      "WebAttack": 38,
+      "Infiltration": 6,
+      "Heartbleed": 2
+    },
+    "models": {
+      "lightgbm": {
+        "train_seconds": 43.79777099000057,
+        "train_peak_rss_delta_mb": 103.203125,
+        "model_size_mb": 2.700315475463867,
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "subsample": 0.8,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "n_jobs": 8,
+          "verbose": -1
+        },
+        "test": {
+          "precision": 0.9994748755092803,
+          "recall": 0.9996196823442056,
+          "f1": 0.9995472736821137,
+          "macro_f1": 0.9997299236694039,
+          "fpr": 0.00010141313964589329,
+          "tp": 55196,
+          "fp": 29,
+          "tn": 285930,
+          "fn": 21,
+          "roc_auc": 0.9999977075704347,
+          "pr_auc": 0.9999904835367692
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 285959,
+            "flagged_rate": 0.00010141313964589329
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 1.0
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 0.9992810927390366
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 0.9999416433239963
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.9582089552238806
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.9210526315789473
+          }
+        }
+      },
+      "knn": {
+        "train_seconds": 0.05054764400119893,
+        "train_peak_rss_delta_mb": 0.00390625,
+        "model_size_mb": 24.03306007385254,
+        "params": {
+          "n_neighbors": 5,
+          "n_reference": 100000,
+          "n_jobs": 8
+        },
+        "threshold_rule": "val benign FPR=0.01",
+        "threshold": 2.623324155807495,
+        "test": {
+          "precision": 0.9248687401721702,
+          "recall": 0.6284658710179836,
+          "f1": 0.7483879315922276,
+          "macro_f1": 0.8544064437901913,
+          "fpr": 0.009858056574543902,
+          "tp": 34702,
+          "fp": 2819,
+          "tn": 283140,
+          "fn": 20515,
+          "roc_auc": 0.9920876282467308,
+          "pr_auc": 0.9287283512928097
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 285959,
+            "flagged_rate": 0.009858056574543902
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 0.04054054054054054
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 0.9964054636951833
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 0.4097222222222222
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 1.0
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.6447761194029851
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.5
+          }
+        }
+      }
+    },
+    "train_test_hash_overlap": 0,
+    "preprocessing": {
+      "n_in": 77,
+      "n_out": 63,
+      "dropped_constant": [
+        "Bwd URG Flags"
+      ],
+      "dropped_correlated": [
+        "Total Bwd packets",
+        "Total Length of Bwd Packet",
+        "Fwd IAT Total",
+        "Fwd IAT Max",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Bwd Packet/Bulk Avg",
+        "Idle Max"
+      ],
+      "features": [
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Length of Fwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Min"
+      ],
+      "scaled": false
+    },
+    "hybrid": {
+      "classifier": "lightgbm",
+      "anomaly": "knn",
+      "added_fpr_budget": 0.01,
+      "tau_a": 2.622697353363037,
+      "val_fpr": 0.010081970652827708,
+      "matched_threshold": 7.795925812241925e-07,
+      "test": {
+        "precision": 0.9509871481239017,
+        "recall": 0.9997102341670138,
+        "f1": 0.9747402064222208,
+        "macro_f1": 0.9848564366317177,
+        "fpr": 0.00994897869974367,
+        "tp": 55201,
+        "fp": 2845,
+        "tn": 283114,
+        "fn": 16,
+        "roc_auc": 0.9998212741871941,
+        "pr_auc": 0.9991521132576798
+      },
+      "per_family_flagged": {
+        "BENIGN": {
+          "n": 285959,
+          "flagged_rate": 0.00994897869974367
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 1.0
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 1.0
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 34272,
+          "flagged_rate": 0.9999708216619981
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 1.0
+        },
+        "PortScan": {
+          "n": 335,
+          "flagged_rate": 0.9641791044776119
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.9210526315789473
+        }
+      },
+      "control_classifier_matched_fpr": {
+        "test": {
+          "precision": 0.9530500224393275,
+          "recall": 0.9999456689063151,
+          "f1": 0.9759348127723131,
+          "macro_f1": 0.9855754569693425,
+          "fpr": 0.009511853097821715,
+          "tp": 55214,
+          "fp": 2720,
+          "tn": 283239,
+          "fn": 3,
+          "roc_auc": 0.9999977075704347,
+          "pr_auc": 0.9999904835367692
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 285959,
+            "flagged_rate": 0.009511853097821715
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 1.0
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.9940298507462687
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 1.0
+          }
+        }
+      },
+      "latency_additive_estimate": null
+    },
+    "variant": "attempted_drop",
+    "prepare": {
+      "attempted_policy": "drop",
+      "deduplicate": true,
+      "include_port": false,
+      "drop_negative_duration": true
+    },
+    "split_kind": "group",
+    "n_rows": 1705851
+  },
+  {
+    "seed": 0,
+    "task": "binary",
+    "tag": "attempted_attack",
+    "sizes": {
+      "train": 1028523,
+      "val": 342821,
+      "test": 342837
+    },
+    "train_family_counts": {
+      "BENIGN": 857879,
+      "DoS": 106246,
+      "DDoS": 57073,
+      "BruteForce": 4183,
+      "WebAttack": 1234,
+      "PortScan": 1004,
+      "Bot": 871,
+      "Infiltration": 26,
+      "Heartbleed": 7
+    },
+    "test_family_counts": {
+      "BENIGN": 285951,
+      "DoS": 35416,
+      "DDoS": 19025,
+      "BruteForce": 1394,
+      "WebAttack": 411,
+      "PortScan": 335,
+      "Bot": 290,
+      "Infiltration": 13,
+      "Heartbleed": 2
+    },
+    "models": {
+      "lightgbm": {
+        "train_seconds": 41.21751058500013,
+        "train_peak_rss_delta_mb": 85.1484375,
+        "model_size_mb": 2.6626787185668945,
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "subsample": 0.8,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "n_jobs": 8,
+          "verbose": -1
+        },
+        "test": {
+          "precision": 0.9974518935067217,
+          "recall": 0.997785043771754,
+          "f1": 0.9976184408257244,
+          "macro_f1": 0.9985722838366744,
+          "fpr": 0.0005070798843158443,
+          "tp": 56760,
+          "fp": 145,
+          "tn": 285806,
+          "fn": 126,
+          "roc_auc": 0.9999942779713726,
+          "pr_auc": 0.9999740758513737
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 285951,
+            "flagged_rate": 0.0005070798843158443
+          },
+          "Bot": {
+            "n": 290,
+            "flagged_rate": 0.6827586206896552
+          },
+          "BruteForce": {
+            "n": 1394,
+            "flagged_rate": 0.9985652797704447
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 35416,
+            "flagged_rate": 0.9996611700926135
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 13,
+            "flagged_rate": 0.6923076923076923
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.9671641791044776
+          },
+          "WebAttack": {
+            "n": 411,
+            "flagged_rate": 0.9878345498783455
+          }
+        }
+      },
+      "knn": {
+        "train_seconds": 0.05054288899918902,
+        "train_peak_rss_delta_mb": 0.00390625,
+        "model_size_mb": 24.03306007385254,
+        "params": {
+          "n_neighbors": 5,
+          "n_reference": 100000,
+          "n_jobs": 8
+        },
+        "threshold_rule": "val benign FPR=0.01",
+        "threshold": 2.540679693222046,
+        "test": {
+          "precision": 0.931586232785116,
+          "recall": 0.6980100551981155,
+          "f1": 0.79805846707333,
+          "macro_f1": 0.8818881555125592,
+          "fpr": 0.010197551328724151,
+          "tp": 39707,
+          "fp": 2916,
+          "tn": 283035,
+          "fn": 17179,
+          "roc_auc": 0.9794495774744524,
+          "pr_auc": 0.9194706396742411
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 285951,
+            "flagged_rate": 0.010197551328724151
+          },
+          "Bot": {
+            "n": 290,
+            "flagged_rate": 0.03103448275862069
+          },
+          "BruteForce": {
+            "n": 1394,
+            "flagged_rate": 0.9777618364418939
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 35416,
+            "flagged_rate": 0.5383160153602892
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 13,
+            "flagged_rate": 0.46153846153846156
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.6567164179104478
+          },
+          "WebAttack": {
+            "n": 411,
+            "flagged_rate": 0.0413625304136253
+          }
+        }
+      }
+    },
+    "train_test_hash_overlap": 0,
+    "preprocessing": {
+      "n_in": 77,
+      "n_out": 63,
+      "dropped_constant": [
+        "Bwd URG Flags"
+      ],
+      "dropped_correlated": [
+        "Total Bwd packets",
+        "Total Length of Bwd Packet",
+        "Fwd IAT Total",
+        "Fwd IAT Max",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Bwd Packet/Bulk Avg",
+        "Idle Max"
+      ],
+      "features": [
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Length of Fwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Min"
+      ],
+      "scaled": false
+    },
+    "hybrid": {
+      "classifier": "lightgbm",
+      "anomaly": "knn",
+      "added_fpr_budget": 0.01,
+      "tau_a": 2.5399158000946045,
+      "val_fpr": 0.010481256491769224,
+      "matched_threshold": 2.9507837310287176e-05,
+      "test": {
+        "precision": 0.9488833912810912,
+        "recall": 0.997890517877861,
+        "f1": 0.9727701139576729,
+        "macro_f1": 0.9835922616525943,
+        "fpr": 0.010694139905088634,
+        "tp": 56766,
+        "fp": 3058,
+        "tn": 282893,
+        "fn": 120,
+        "roc_auc": 0.9973889343143993,
+        "pr_auc": 0.9950474697959951
+      },
+      "per_family_flagged": {
+        "BENIGN": {
+          "n": 285951,
+          "flagged_rate": 0.010694139905088634
+        },
+        "Bot": {
+          "n": 290,
+          "flagged_rate": 0.6827586206896552
+        },
+        "BruteForce": {
+          "n": 1394,
+          "flagged_rate": 0.9992826398852224
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 35416,
+          "flagged_rate": 0.9996894059182291
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 13,
+          "flagged_rate": 0.8461538461538461
+        },
+        "PortScan": {
+          "n": 335,
+          "flagged_rate": 0.9731343283582089
+        },
+        "WebAttack": {
+          "n": 411,
+          "flagged_rate": 0.9878345498783455
+        }
+      },
+      "control_classifier_matched_fpr": {
+        "test": {
+          "precision": 0.9476560157265185,
+          "recall": 0.999964841964631,
+          "f1": 0.9731079786506089,
+          "macro_f1": 0.9837900915965533,
+          "fpr": 0.010987896527726778,
+          "tp": 56884,
+          "fp": 3142,
+          "tn": 282809,
+          "fn": 2,
+          "roc_auc": 0.9999942779713726,
+          "pr_auc": 0.9999740758513737
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 285951,
+            "flagged_rate": 0.010987896527726778
+          },
+          "Bot": {
+            "n": 290,
+            "flagged_rate": 0.996551724137931
+          },
+          "BruteForce": {
+            "n": 1394,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 35416,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 13,
+            "flagged_rate": 1.0
+          },
+          "PortScan": {
+            "n": 335,
+            "flagged_rate": 0.9970149253731343
+          },
+          "WebAttack": {
+            "n": 411,
+            "flagged_rate": 1.0
+          }
+        }
+      },
+      "latency_additive_estimate": null
+    },
+    "variant": "attempted_attack",
+    "prepare": {
+      "attempted_policy": "attack",
+      "deduplicate": true,
+      "include_port": false,
+      "drop_negative_duration": true
+    },
+    "split_kind": "group",
+    "n_rows": 1714181
+  },
+  {
+    "seed": 0,
+    "task": "binary",
+    "tag": "with_dst_port",
+    "sizes": {
+      "train": 1104193,
+      "val": 368050,
+      "test": 368066
+    },
+    "train_family_counts": {
+      "BENIGN": 885122,
+      "DoS": 102817,
+      "DDoS": 57074,
+      "PortScan": 54426,
+      "BruteForce": 4171,
+      "Bot": 443,
+      "WebAttack": 114,
+      "Infiltration": 19,
+      "Heartbleed": 7
+    },
+    "test_family_counts": {
+      "BENIGN": 295042,
+      "DoS": 34272,
+      "DDoS": 19025,
+      "PortScan": 18142,
+      "BruteForce": 1391,
+      "Bot": 148,
+      "WebAttack": 38,
+      "Infiltration": 6,
+      "Heartbleed": 2
+    },
+    "models": {
+      "lightgbm": {
+        "train_seconds": 39.84660181500294,
+        "train_peak_rss_delta_mb": 116.5859375,
+        "model_size_mb": 2.6388463973999023,
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "subsample": 0.8,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "n_jobs": 8,
+          "verbose": -1
+        },
+        "test": {
+          "precision": 0.9861901778661509,
+          "recall": 0.9916191936897458,
+          "f1": 0.9888972345510413,
+          "macro_f1": 0.9930699080729335,
+          "fpr": 0.003436798828641346,
+          "tp": 72412,
+          "fp": 1014,
+          "tn": 294028,
+          "fn": 612,
+          "roc_auc": 0.999886965310606,
+          "pr_auc": 0.9995391978298069
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 295042,
+            "flagged_rate": 0.003436798828641346
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 1.0
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 18142,
+            "flagged_rate": 0.9664866056664094
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.9210526315789473
+          }
+        }
+      },
+      "knn": {
+        "train_seconds": 0.050529413998447126,
+        "train_peak_rss_delta_mb": 0.00390625,
+        "model_size_mb": 24.79599952697754,
+        "params": {
+          "n_neighbors": 5,
+          "n_reference": 100000,
+          "n_jobs": 8
+        },
+        "threshold_rule": "val benign FPR=0.01",
+        "threshold": 2.5994346141815186,
+        "test": {
+          "precision": 0.9336329522645955,
+          "recall": 0.5860265118317266,
+          "f1": 0.7200740366818106,
+          "macro_f1": 0.8330861765726086,
+          "fpr": 0.010310396485924038,
+          "tp": 42794,
+          "fp": 3042,
+          "tn": 292000,
+          "fn": 30230,
+          "roc_auc": 0.9192892019787883,
+          "pr_auc": 0.8212763984899025
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 295042,
+            "flagged_rate": 0.010310396485924038
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 1.0
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 0.9985621854780733
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 0.6417775443510738
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 1.0
+          },
+          "PortScan": {
+            "n": 18142,
+            "flagged_rate": 0.01168559144526513
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 0.4473684210526316
+          }
+        }
+      }
+    },
+    "train_test_hash_overlap": 0,
+    "preprocessing": {
+      "n_in": 78,
+      "n_out": 65,
+      "dropped_constant": [
+        "Bwd URG Flags"
+      ],
+      "dropped_correlated": [
+        "Total Bwd packets",
+        "Total Length of Bwd Packet",
+        "Fwd IAT Total",
+        "Fwd IAT Max",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Idle Max"
+      ],
+      "features": [
+        "Dst Port",
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Length of Fwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Packet/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Min"
+      ],
+      "scaled": false
+    },
+    "hybrid": {
+      "classifier": "lightgbm",
+      "anomaly": "knn",
+      "added_fpr_budget": 0.01,
+      "tau_a": 2.5994346141815186,
+      "val_fpr": 0.01339204002359114,
+      "matched_threshold": 7.711286925061898e-05,
+      "test": {
+        "precision": 0.9469595919968615,
+        "recall": 0.9916465819456617,
+        "f1": 0.9687880450051507,
+        "macro_f1": 0.9804171236313806,
+        "fpr": 0.013747195314565384,
+        "tp": 72414,
+        "fp": 4056,
+        "tn": 290986,
+        "fn": 610,
+        "roc_auc": 0.9853037686453275,
+        "pr_auc": 0.9706470304928742
+      },
+      "per_family_flagged": {
+        "BENIGN": {
+          "n": 295042,
+          "flagged_rate": 0.013747195314565384
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 1.0
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 1.0
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 34272,
+          "flagged_rate": 1.0
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 1.0
+        },
+        "PortScan": {
+          "n": 18142,
+          "flagged_rate": 0.9665417263807738
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.9210526315789473
+        }
+      },
+      "control_classifier_matched_fpr": {
+        "test": {
+          "precision": 0.9484861473717024,
+          "recall": 0.9999863058720421,
+          "f1": 0.9735556251791511,
+          "macro_f1": 0.9833936875228229,
+          "fpr": 0.013442153998413786,
+          "tp": 73023,
+          "fp": 3966,
+          "tn": 291076,
+          "fn": 1,
+          "roc_auc": 0.999886965310606,
+          "pr_auc": 0.9995391978298069
+        },
+        "per_family_flagged": {
+          "BENIGN": {
+            "n": 295042,
+            "flagged_rate": 0.013442153998413786
+          },
+          "Bot": {
+            "n": 148,
+            "flagged_rate": 1.0
+          },
+          "BruteForce": {
+            "n": 1391,
+            "flagged_rate": 1.0
+          },
+          "DDoS": {
+            "n": 19025,
+            "flagged_rate": 1.0
+          },
+          "DoS": {
+            "n": 34272,
+            "flagged_rate": 1.0
+          },
+          "Heartbleed": {
+            "n": 2,
+            "flagged_rate": 1.0
+          },
+          "Infiltration": {
+            "n": 6,
+            "flagged_rate": 0.8333333333333334
+          },
+          "PortScan": {
+            "n": 18142,
+            "flagged_rate": 1.0
+          },
+          "WebAttack": {
+            "n": 38,
+            "flagged_rate": 1.0
+          }
+        }
+      },
+      "latency_additive_estimate": null
+    },
+    "variant": "with_dst_port",
+    "prepare": {
+      "attempted_policy": "benign",
+      "deduplicate": true,
+      "include_port": true,
+      "drop_negative_duration": true
+    },
+    "split_kind": "group",
+    "n_rows": 1840309
+  }
+]

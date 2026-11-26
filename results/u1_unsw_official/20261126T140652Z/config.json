@@ -1,0 +1,45 @@
+{
+  "dataset": {
+    "name": "unsw_nb15",
+    "raw_dir": "data/raw/unsw_nb15"
+  },
+  "prepare": {
+    "deduplicate": true,
+    "exclude": [
+      "stcpb",
+      "dtcpb"
+    ]
+  },
+  "preprocess": {
+    "corr_threshold": 0.99
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "split": {
+    "val_frac": 0.2,
+    "test_frac": 0.2
+  },
+  "hybrid": {
+    "added_fpr": 0.01,
+    "classifier": "lightgbm",
+    "anomaly": "knn"
+  },
+  "models": {
+    "supervised": [
+      "logreg",
+      "random_forest",
+      "lightgbm",
+      "xgboost"
+    ],
+    "anomaly": [
+      "isolation_forest",
+      "autoencoder",
+      "knn"
+    ],
+    "params": {}
+  },
+  "mode": "official"
+}

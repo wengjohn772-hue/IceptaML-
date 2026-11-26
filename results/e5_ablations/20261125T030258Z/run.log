@@ -1,0 +1,38 @@
+2026-11-25 04:02:58,438 INFO run dir /home/wizzol/Desktop/IceptaML/results/e5_ablations/20261125T030258Z
+2026-11-25 04:03:21,258 INFO [reference seed=0] fit lightgbm (binary) on 1028134 rows
+2026-11-25 04:04:22,547 INFO    lightgbm: {'precision': 0.9995, 'recall': 0.9995, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 04:04:22,673 INFO [reference seed=0] fit knn on 862485 benign rows
+2026-11-25 04:09:27,209 INFO    knn: {'precision': 0.934, 'recall': 0.7391, 'f1': 0.8252, 'fpr': 0.01, 'pr_auc': 0.9341}
+2026-11-25 04:09:28,852 INFO    hybrid: {'recall': 0.9997, 'f1': 0.9741, 'fpr': 0.0101, 'pr_auc': 0.9996} | control: {'recall': 0.9999, 'f1': 0.9747, 'fpr': 0.01}
+2026-11-25 04:09:28,871 INFO reference: train/test identical-vector overlap = 0
+2026-11-25 04:09:51,841 INFO [naive_no_dedup seed=0] fit lightgbm (binary) on 1260469 rows
+2026-11-25 04:10:59,326 INFO    lightgbm: {'precision': 0.9848, 'recall': 0.9906, 'f1': 0.9877, 'macro_f1': 0.9922, 'fpr': 0.004, 'pr_auc': 0.9993}
+2026-11-25 04:10:59,515 INFO [naive_no_dedup seed=0] fit knn on 1000083 benign rows
+2026-11-25 04:17:17,655 INFO    knn: {'precision': 0.9261, 'recall': 0.4638, 'f1': 0.6181, 'fpr': 0.0096, 'pr_auc': 0.7518}
+2026-11-25 04:17:19,602 INFO    hybrid: {'recall': 0.9907, 'f1': 0.9699, 'fpr': 0.0136, 'pr_auc': 0.967} | control: {'recall': 1.0, 'f1': 0.9743, 'fpr': 0.0137}
+2026-11-25 04:17:19,624 INFO naive_no_dedup: train/test identical-vector overlap = 25738
+2026-11-25 04:17:38,316 INFO [dedup_naive_split seed=0] fit lightgbm (binary) on 1028142 rows
+2026-11-25 04:18:34,282 INFO    lightgbm: {'precision': 0.9996, 'recall': 0.9996, 'f1': 0.9996, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 04:18:34,418 INFO [dedup_naive_split seed=0] fit knn on 862493 benign rows
+2026-11-25 04:23:20,491 INFO    knn: {'precision': 0.9335, 'recall': 0.7337, 'f1': 0.8216, 'fpr': 0.01, 'pr_auc': 0.9357}
+2026-11-25 04:23:22,066 INFO    hybrid: {'recall': 0.9997, 'f1': 0.9742, 'fpr': 0.0101, 'pr_auc': 0.9998} | control: {'recall': 1.0, 'f1': 0.9751, 'fpr': 0.0098}
+2026-11-25 04:23:22,083 INFO dedup_naive_split: train/test identical-vector overlap = 18
+2026-11-25 04:23:42,810 INFO [attempted_drop seed=0] fit lightgbm (binary) on 1023503 rows
+2026-11-25 04:24:34,376 INFO    lightgbm: {'precision': 0.9995, 'recall': 0.9996, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 04:24:34,546 INFO [attempted_drop seed=0] fit knn on 857854 benign rows
+2026-11-25 04:29:11,051 INFO    knn: {'precision': 0.9249, 'recall': 0.6285, 'f1': 0.7484, 'fpr': 0.0099, 'pr_auc': 0.9287}
+2026-11-25 04:29:12,695 INFO    hybrid: {'recall': 0.9997, 'f1': 0.9747, 'fpr': 0.0099, 'pr_auc': 0.9992} | control: {'recall': 0.9999, 'f1': 0.9759, 'fpr': 0.0095}
+2026-11-25 04:29:12,715 INFO attempted_drop: train/test identical-vector overlap = 0
+2026-11-25 04:29:32,979 INFO [attempted_attack seed=0] fit lightgbm (binary) on 1028523 rows
+2026-11-25 04:30:21,123 INFO    lightgbm: {'precision': 0.9975, 'recall': 0.9978, 'f1': 0.9976, 'macro_f1': 0.9986, 'fpr': 0.0005, 'pr_auc': 1.0}
+2026-11-25 04:30:21,276 INFO [attempted_attack seed=0] fit knn on 857879 benign rows
+2026-11-25 04:34:58,467 INFO    knn: {'precision': 0.9316, 'recall': 0.698, 'f1': 0.7981, 'fpr': 0.0102, 'pr_auc': 0.9195}
+2026-11-25 04:35:00,245 INFO    hybrid: {'recall': 0.9979, 'f1': 0.9728, 'fpr': 0.0107, 'pr_auc': 0.995} | control: {'recall': 1.0, 'f1': 0.9731, 'fpr': 0.011}
+2026-11-25 04:35:00,266 INFO attempted_attack: train/test identical-vector overlap = 0
+2026-11-25 04:35:21,734 INFO [with_dst_port seed=0] fit lightgbm (binary) on 1104193 rows
+2026-11-25 04:36:08,286 INFO    lightgbm: {'precision': 0.9862, 'recall': 0.9916, 'f1': 0.9889, 'macro_f1': 0.9931, 'fpr': 0.0034, 'pr_auc': 0.9995}
+2026-11-25 04:36:08,455 INFO [with_dst_port seed=0] fit knn on 885122 benign rows
+2026-11-25 04:41:08,967 INFO    knn: {'precision': 0.9336, 'recall': 0.586, 'f1': 0.7201, 'fpr': 0.0103, 'pr_auc': 0.8213}
+2026-11-25 04:41:10,826 INFO    hybrid: {'recall': 0.9916, 'f1': 0.9688, 'fpr': 0.0137, 'pr_auc': 0.9706} | control: {'recall': 1.0, 'f1': 0.9736, 'fpr': 0.0134}
+2026-11-25 04:41:10,847 INFO with_dst_port: train/test identical-vector overlap = 0
+2026-11-25 04:41:10,899 INFO done

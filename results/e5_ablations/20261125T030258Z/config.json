@@ -1,0 +1,76 @@
+{
+  "dataset": {
+    "name": "cicids2017_corrected",
+    "raw_dir": "data/raw/cicids2017_corrected",
+    "cache_dir": "data/interim"
+  },
+  "prepare": {
+    "attempted_policy": "benign",
+    "deduplicate": true,
+    "include_port": false,
+    "drop_negative_duration": true
+  },
+  "preprocess": {
+    "corr_threshold": 0.99
+  },
+  "seeds": [
+    0
+  ],
+  "split": {
+    "val_frac": 0.2,
+    "test_frac": 0.2
+  },
+  "hybrid": {
+    "added_fpr": 0.01,
+    "classifier": "lightgbm",
+    "anomaly": "knn"
+  },
+  "models": {
+    "supervised": [
+      "logreg",
+      "random_forest",
+      "lightgbm",
+      "xgboost"
+    ],
+    "anomaly": [
+      "isolation_forest",
+      "autoencoder",
+      "knn"
+    ],
+    "params": {}
+  },
+  "variants": {
+    "reference": [
+      {},
+      "group"
+    ],
+    "naive_no_dedup": [
+      {
+        "deduplicate": false
+      },
+      "naive"
+    ],
+    "dedup_naive_split": [
+      {},
+      "naive"
+    ],
+    "attempted_drop": [
+      {
+        "attempted_policy": "drop"
+      },
+      "group"
+    ],
+    "attempted_attack": [
+      {
+        "attempted_policy": "attack"
+      },
+      "group"
+    ],
+    "with_dst_port": [
+      {
+        "include_port": true
+      },
+      "group"
+    ]
+  }
+}

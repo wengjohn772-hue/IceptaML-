@@ -1,0 +1,114 @@
+{
+  "dataset": {
+    "name": "cicids2017_corrected",
+    "raw_dir": "data/raw/cicids2017_corrected",
+    "cache_dir": "data/interim"
+  },
+  "prepare": {
+    "attempted_policy": "benign",
+    "deduplicate": true,
+    "include_port": false,
+    "drop_negative_duration": true
+  },
+  "preprocess": {
+    "corr_threshold": 0.99
+  },
+  "seeds": [
+    0
+  ],
+  "split": {
+    "val_frac": 0.2,
+    "test_frac": 0.2
+  },
+  "hybrid": {
+    "added_fpr": 0.01,
+    "classifier": "lightgbm",
+    "anomaly": "knn"
+  },
+  "models": {
+    "supervised": [
+      "logreg",
+      "random_forest",
+      "lightgbm",
+      "xgboost"
+    ],
+    "anomaly": [
+      "isolation_forest",
+      "autoencoder",
+      "knn"
+    ],
+    "params": {}
+  },
+  "supervised": [
+    "random_forest",
+    "lightgbm"
+  ],
+  "anomaly_models": [
+    "knn"
+  ],
+  "jobs": [
+    [
+      "static",
+      [
+        "Monday",
+        "Tuesday"
+      ],
+      [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ]
+    ],
+    [
+      "sliding",
+      [
+        "Tuesday"
+      ],
+      [
+        "Wednesday"
+      ]
+    ],
+    [
+      "cumulative",
+      [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      [
+        "Thursday"
+      ]
+    ],
+    [
+      "sliding",
+      [
+        "Wednesday"
+      ],
+      [
+        "Thursday"
+      ]
+    ],
+    [
+      "cumulative",
+      [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      [
+        "Friday"
+      ]
+    ],
+    [
+      "sliding",
+      [
+        "Thursday"
+      ],
+      [
+        "Friday"
+      ]
+    ]
+  ],
+  "label_delay_days": 1
+}

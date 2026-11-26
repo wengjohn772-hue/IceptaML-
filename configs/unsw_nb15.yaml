@@ -1,0 +1,29 @@
+# Secondary benchmark: UNSW-NB15 official training/testing files.
+# Model, preprocessing, split-fraction and cascade settings are IDENTICAL to configs/base.yaml
+# (the cascade design and k-NN choice were fixed on CIC-IDS2017 and are transferred unchanged).
+dataset:
+  name: unsw_nb15
+  raw_dir: data/raw/unsw_nb15
+
+prepare:
+  deduplicate: true             # (fhash, family) within each official partition
+  exclude: [stcpb, dtcpb]       # random TCP initial sequence numbers (identifier-like)
+
+preprocess:
+  corr_threshold: 0.99          # fitted on training rows only
+
+seeds: [0, 1, 2]
+
+split:
+  val_frac: 0.2
+  test_frac: 0.2
+
+hybrid:
+  added_fpr: 0.01
+  classifier: lightgbm
+  anomaly: knn
+
+models:
+  supervised: [logreg, random_forest, lightgbm, xgboost]
+  anomaly: [isolation_forest, autoencoder, knn]
+  params: {}

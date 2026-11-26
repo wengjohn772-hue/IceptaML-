@@ -1,0 +1,78 @@
+{
+  "Tuesday": {
+    "domain_classifier_auc": 0.702473062399865,
+    "n_per_day": 150000,
+    "psi_mean": 0.011117865382169826,
+    "n_features_psi_gt_0.25": 0,
+    "n_features": 61,
+    "psi_top10": {
+      "Fwd Packet Length Max": 0.03785152234433353,
+      "Bwd IAT Mean": 0.03055740973406484,
+      "Packet Length Max": 0.029410053689595997,
+      "Subflow Fwd Bytes": 0.027504935830300243,
+      "Packet Length Std": 0.027501098962123344,
+      "Packet Length Variance": 0.027501098962123344,
+      "Bwd Packet Length Max": 0.026761244647836573,
+      "Bwd Packets/s": 0.025116020265985254,
+      "Flow Bytes/s": 0.02464557169451762,
+      "Fwd IAT Min": 0.023154419424353905
+    }
+  },
+  "Wednesday": {
+    "domain_classifier_auc": 0.7038100021716008,
+    "n_per_day": 150000,
+    "psi_mean": 0.01267446458285698,
+    "n_features_psi_gt_0.25": 0,
+    "n_features": 63,
+    "psi_top10": {
+      "Fwd Packet Length Max": 0.0426182610289486,
+      "Fwd PSH Flags": 0.03595753345128222,
+      "Total Length of Fwd Packet": 0.031739412359918825,
+      "Bwd IAT Std": 0.031269375400742476,
+      "Subflow Fwd Bytes": 0.030532080579563876,
+      "Fwd Packet Length Std": 0.02761471924678411,
+      "Fwd Packet Length Mean": 0.02733250606575809,
+      "Fwd IAT Mean": 0.0266883765288769,
+      "Bwd IAT Mean": 0.025404412381822748,
+      "Fwd IAT Min": 0.02421632927941867
+    }
+  },
+  "Thursday": {
+    "domain_classifier_auc": 0.7263398747275903,
+    "n_per_day": 150000,
+    "psi_mean": 0.01632611599431772,
+    "n_features_psi_gt_0.25": 0,
+    "n_features": 63,
+    "psi_top10": {
+      "Bwd IAT Mean": 0.053591882719817914,
+      "Bwd IAT Total": 0.04835934215183608,
+      "Bwd IAT Max": 0.04730732188431426,
+      "Subflow Fwd Bytes": 0.04304859300096811,
+      "Fwd Packet Length Mean": 0.04001811301567065,
+      "Fwd Packet Length Max": 0.03837808227238272,
+      "Fwd IAT Mean": 0.03691852792200805,
+      "Bwd IAT Std": 0.03430072874170873,
+      "Total Length of Fwd Packet": 0.03370153810995796,
+      "Fwd PSH Flags": 0.0325666959971499
+    }
+  },
+  "Friday": {
+    "domain_classifier_auc": 0.7259484696338512,
+    "n_per_day": 150000,
+    "psi_mean": 0.0126665168875105,
+    "n_features_psi_gt_0.25": 0,
+    "n_features": 61,
+    "psi_top10": {
+      "Flow Duration": 0.038595283172414334,
+      "Bwd Packets/s": 0.03449220234217348,
+      "Bwd IAT Std": 0.03373542011403905,
+      "FWD Init Win Bytes": 0.03290435869850496,
+      "Flow Packets/s": 0.032586915451904175,
+      "Bwd IAT Mean": 0.031604429994881195,
+      "Fwd Packets/s": 0.031098832003522262,
+      "Fwd PSH Flags": 0.028353881163480574,
+      "Down/Up Ratio": 0.027242986265202506,
+      "Flow IAT Max": 0.026942891866168515
+    }
+  }
+}

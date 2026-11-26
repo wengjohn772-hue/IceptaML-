@@ -1,0 +1,25 @@
+{
+  "config": {
+    "attempted_policy": "benign",
+    "deduplicate": true,
+    "include_port": true,
+    "drop_negative_duration": true
+  },
+  "rows_in": 2100814,
+  "rows_after_attempted_policy": 2100814,
+  "dropped_negative_duration": 31,
+  "dropped_duplicates": 260474,
+  "rows_out": 1840309,
+  "family_counts": {
+    "BENIGN": 1475190,
+    "DoS": 171362,
+    "DDoS": 95123,
+    "PortScan": 90710,
+    "BruteForce": 6953,
+    "Bot": 738,
+    "WebAttack": 190,
+    "Infiltration": 32,
+    "Heartbleed": 11
+  },
+  "n_features_candidate": 78
+}

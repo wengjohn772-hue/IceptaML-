@@ -1,0 +1,74 @@
+{
+  "cicids2017_corrected": {
+    "description": "CIC-IDS2017, corrected CICFlowMeter re-extraction and relabelling by Engelen, Rimmer & Joosen (2021)",
+    "citation": [
+      "Sharafaldin, Habibi Lashkari & Ghorbani (2018). Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization. ICISSP.",
+      "Engelen, Rimmer & Joosen (2021). Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study. IEEE S&P Workshops (WTMC)."
+    ],
+    "source_url": "https://intrusion-detection.distrinet-research.be/WTMC2021/Dataset/dataset.zip",
+    "server_last_modified": "Wed, 24 Nov 2021 18:52:13 GMT",
+    "downloaded_utc": "2026-11-23",
+    "local_dir": "data/raw/cicids2017_corrected",
+    "files": {
+      "Friday-WorkingHours.csv": {
+        "bytes": 282607319,
+        "sha256": "8bf5a79222d2a553b75fe1ee81cc3ddff89b87befaef52e62368fdb2e3a79def"
+      },
+      "Monday-WorkingHours.csv": {
+        "bytes": 208244807,
+        "sha256": "580bc5b3a48ccaa9b61d6936bb88adb00a6a069a02c974e946bd324bc09971bc"
+      },
+      "Thursday-WorkingHours.csv": {
+        "bytes": 187707525,
+        "sha256": "3db32a8e9a4da80aa15fd0bbf69733c8de8c6e6147fe279770eec1be6c263d65"
+      },
+      "Tuesday-WorkingHours.csv": {
+        "bytes": 178453210,
+        "sha256": "59d60eff01526b511fa575a08a9a0e241674276adf1aa07471c947f7d733e19a"
+      },
+      "Wednesday-WorkingHours.csv": {
+        "bytes": 291529516,
+        "sha256": "820446eb19713031827a1893871e30fb9da4c3b21ad5cd15d9a2ef6686a37583"
+      },
+      "dataset.zip": {
+        "bytes": 333841436,
+        "sha256": "4d535da19795d85376ae1397d161329e3b06fc47d9a5a68cd9be2cd7ecee0f2a"
+      }
+    }
+  },
+  "unsw_nb15": {
+    "description": "UNSW-NB15, official partitioned training/testing sets (Argus/Bro flow features, attack_cat + label)",
+    "citation": [
+      "Moustafa & Slay (2015). UNSW-NB15: a comprehensive data set for network intrusion detection systems. MilCIS.",
+      "Moustafa & Slay (2016). The evaluation of Network Anomaly Detection Systems: Statistical analysis of the UNSW-NB15 data set and the comparison with the KDD99 data set. Information Security Journal: A Global Perspective."
+    ],
+    "source_page": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+    "source_url": "UNSW SharePoint folder 'UNSW-NB15 dataset/CSV Files' (guest link on the source page); fetched by scripts/fetch_unsw.sh",
+    "server_last_modified": "2024-02-09 (SharePoint TimeLastModified)",
+    "downloaded_utc": "2026-11-26",
+    "local_dir": "data/raw/unsw_nb15",
+    "files": {
+      "NUSW-NB15_features.csv": {
+        "bytes": 4044,
+        "sha256": "c55f19cceebb6360dc50f44f8a5f246ccefbcf8a6c604ac1ad46e643869cafce"
+      },
+      "The UNSW-NB15 description.pdf": {
+        "bytes": 189112,
+        "sha256": "20784d87509db0185b5d816f01a4ea04e60be180798e2d38cabb500f6dd13999"
+      },
+      "UNSW-NB15_LIST_EVENTS.csv": {
+        "bytes": 4639,
+        "sha256": "5b40f8128e2c87e691157c76debde04c328b0eb66bab97f1e7e17625f84497f2"
+      },
+      "UNSW_NB15_testing-set.csv": {
+        "bytes": 15380800,
+        "sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559"
+      },
+      "UNSW_NB15_training-set.csv": {
+        "bytes": 32293018,
+        "sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa"
+      }
+    },
+    "not_downloaded": "Full CSVs UNSW-NB15_1..4.csv (2.54M records) and NUSW-NB15_GT.csv: optional, `scripts/fetch_unsw.sh --full`; not used in this study"
+  }
+}

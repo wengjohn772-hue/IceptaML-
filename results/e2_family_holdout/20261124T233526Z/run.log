@@ -1,0 +1,130 @@
+2026-11-25 00:35:26,226 INFO run dir /home/wizzol/Desktop/IceptaML/results/e2_family_holdout/20261124T233526Z
+2026-11-25 00:35:50,372 INFO [holdout_DoS seed=0] fit logreg (binary) on 925317 rows
+2026-11-25 00:36:05,184 INFO    logreg: {'precision': 0.9952, 'recall': 0.1076, 'f1': 0.1942, 'macro_f1': 0.4821, 'fpr': 0.0003, 'pr_auc': 0.714}
+2026-11-25 00:36:05,184 INFO [holdout_DoS seed=0] fit random_forest (binary) on 925317 rows
+2026-11-25 00:38:56,636 INFO    random_forest: {'precision': 0.999, 'recall': 0.1087, 'f1': 0.1961, 'macro_f1': 0.4832, 'fpr': 0.0001, 'pr_auc': 0.9987}
+2026-11-25 00:38:56,636 INFO [holdout_DoS seed=0] fit lightgbm (binary) on 925317 rows
+2026-11-25 00:39:44,368 INFO    lightgbm: {'precision': 0.9994, 'recall': 0.1172, 'f1': 0.2097, 'macro_f1': 0.4909, 'fpr': 0.0, 'pr_auc': 0.9992}
+2026-11-25 00:39:44,368 INFO [holdout_DoS seed=0] fit xgboost (binary) on 925317 rows
+2026-11-25 00:40:45,367 INFO    xgboost: {'precision': 0.9995, 'recall': 0.2424, 'f1': 0.3901, 'macro_f1': 0.594, 'fpr': 0.0001, 'pr_auc': 0.9996}
+2026-11-25 00:40:45,536 INFO [holdout_DoS seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 00:40:58,410 INFO    isolation_forest: {'precision': 0.4183, 'recall': 0.0114, 'f1': 0.0221, 'fpr': 0.0106, 'pr_auc': 0.6657}
+2026-11-25 00:40:58,576 INFO [holdout_DoS seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 00:42:57,914 INFO    autoencoder: {'precision': 0.9047, 'recall': 0.1428, 'f1': 0.2466, 'fpr': 0.0101, 'pr_auc': 0.9095}
+2026-11-25 00:42:58,080 INFO [holdout_DoS seed=0] fit knn on 862485 benign rows
+2026-11-25 00:48:33,295 INFO    knn: {'precision': 0.9822, 'recall': 0.8275, 'f1': 0.8982, 'fpr': 0.01, 'pr_auc': 0.9755}
+2026-11-25 00:48:35,760 INFO    hybrid: {'recall': 0.8303, 'f1': 0.8999, 'fpr': 0.0101, 'pr_auc': 0.9815} | control: {'recall': 0.9987, 'f1': 0.9917, 'fpr': 0.0103}
+2026-11-25 00:48:36,125 INFO UNSEEN DoS detection rate: {'logreg': 0.0005, 'random_forest': 0.0, 'lightgbm': 0.0095, 'xgboost': 0.1499, 'isolation_forest': 0.0115, 'autoencoder': 0.1052, 'knn': 0.808, 'hybrid': 0.8098, 'control': 0.9986}
+2026-11-25 00:48:51,116 INFO [holdout_DDoS seed=0] fit logreg (binary) on 971061 rows
+2026-11-25 00:49:38,040 INFO    logreg: {'precision': 0.9911, 'recall': 0.9829, 'f1': 0.987, 'macro_f1': 0.9906, 'fpr': 0.004, 'pr_auc': 0.9985}
+2026-11-25 00:49:38,040 INFO [holdout_DDoS seed=0] fit random_forest (binary) on 971061 rows
+2026-11-25 00:54:17,659 INFO    random_forest: {'precision': 0.9999, 'recall': 0.9921, 'f1': 0.996, 'macro_f1': 0.9971, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-25 00:54:17,659 INFO [holdout_DDoS seed=0] fit lightgbm (binary) on 971061 rows
+2026-11-25 00:55:13,321 INFO    lightgbm: {'precision': 0.9998, 'recall': 0.9967, 'f1': 0.9983, 'macro_f1': 0.9987, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 00:55:13,321 INFO [holdout_DDoS seed=0] fit xgboost (binary) on 971061 rows
+2026-11-25 00:56:18,751 INFO    xgboost: {'precision': 0.9998, 'recall': 0.9904, 'f1': 0.9951, 'macro_f1': 0.9964, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 00:56:18,917 INFO [holdout_DDoS seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 00:56:31,021 INFO    isolation_forest: {'precision': 0.1243, 'recall': 0.0033, 'f1': 0.0064, 'fpr': 0.0105, 'pr_auc': 0.5726}
+2026-11-25 00:56:31,189 INFO [holdout_DDoS seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 00:59:03,613 INFO    autoencoder: {'precision': 0.8781, 'recall': 0.1598, 'f1': 0.2703, 'fpr': 0.0101, 'pr_auc': 0.8666}
+2026-11-25 00:59:03,786 INFO [holdout_DDoS seed=0] fit knn on 862485 benign rows
+2026-11-25 01:04:59,183 INFO    knn: {'precision': 0.976, 'recall': 0.8945, 'f1': 0.9335, 'fpr': 0.0101, 'pr_auc': 0.9803}
+2026-11-25 01:05:01,453 INFO    hybrid: {'recall': 0.9999, 'f1': 0.9889, 'fpr': 0.0102, 'pr_auc': 0.9997} | control: {'recall': 1.0, 'f1': 0.9891, 'fpr': 0.01}
+2026-11-25 01:05:01,818 INFO UNSEEN DDoS detection rate: {'logreg': 0.9985, 'random_forest': 0.9896, 'lightgbm': 0.9957, 'xgboost': 0.987, 'isolation_forest': 0.0, 'autoencoder': 0.1857, 'knn': 1.0, 'hybrid': 1.0, 'control': 1.0}
+2026-11-25 01:05:18,646 INFO [holdout_PortScan seed=0] fit logreg (binary) on 1027130 rows
+2026-11-25 01:05:59,041 INFO    logreg: {'precision': 0.9801, 'recall': 0.9394, 'f1': 0.9593, 'macro_f1': 0.9758, 'fpr': 0.0037, 'pr_auc': 0.9764}
+2026-11-25 01:05:59,041 INFO [holdout_PortScan seed=0] fit random_forest (binary) on 1027130 rows
+2026-11-25 01:10:39,491 INFO    random_forest: {'precision': 1.0, 'recall': 0.9716, 'f1': 0.9856, 'macro_f1': 0.9914, 'fpr': 0.0, 'pr_auc': 0.994}
+2026-11-25 01:10:39,491 INFO [holdout_PortScan seed=0] fit lightgbm (binary) on 1027130 rows
+2026-11-25 01:11:27,102 INFO    lightgbm: {'precision': 1.0, 'recall': 0.9721, 'f1': 0.9858, 'macro_f1': 0.9915, 'fpr': 0.0, 'pr_auc': 0.9931}
+2026-11-25 01:11:27,102 INFO [holdout_PortScan seed=0] fit xgboost (binary) on 1027130 rows
+2026-11-25 01:12:28,093 INFO    xgboost: {'precision': 1.0, 'recall': 0.9719, 'f1': 0.9858, 'macro_f1': 0.9915, 'fpr': 0.0, 'pr_auc': 0.9962}
+2026-11-25 01:12:28,224 INFO [holdout_PortScan seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 01:12:39,148 INFO    isolation_forest: {'precision': 0.1601, 'recall': 0.0102, 'f1': 0.0192, 'fpr': 0.0105, 'pr_auc': 0.3888}
+2026-11-25 01:12:39,280 INFO [holdout_PortScan seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 01:14:37,337 INFO    autoencoder: {'precision': 0.8375, 'recall': 0.26, 'f1': 0.3968, 'fpr': 0.0099, 'pr_auc': 0.7573}
+2026-11-25 01:14:37,463 INFO [holdout_PortScan seed=0] fit knn on 862485 benign rows
+2026-11-25 01:19:32,078 INFO    knn: {'precision': 0.9354, 'recall': 0.7385, 'f1': 0.8254, 'fpr': 0.01, 'pr_auc': 0.9327}
+2026-11-25 01:19:33,893 INFO    hybrid: {'recall': 0.9908, 'f1': 0.9705, 'fpr': 0.01, 'pr_auc': 0.9954} | control: {'recall': 0.9741, 'f1': 0.962, 'fpr': 0.0101}
+2026-11-25 01:19:34,211 INFO UNSEEN PortScan detection rate: {'logreg': 0.0514, 'random_forest': 0.0502, 'lightgbm': 0.061, 'xgboost': 0.055, 'isolation_forest': 0.1142, 'autoencoder': 0.1482, 'knn': 0.6928, 'hybrid': 0.6946, 'control': 0.1273}
+2026-11-25 01:19:50,363 INFO [holdout_BruteForce seed=0] fit logreg (binary) on 1023963 rows
+2026-11-25 01:20:08,324 INFO    logreg: {'precision': 0.9926, 'recall': 0.877, 'f1': 0.9312, 'macro_f1': 0.9588, 'fpr': 0.0014, 'pr_auc': 0.9069}
+2026-11-25 01:20:08,325 INFO [holdout_BruteForce seed=0] fit random_forest (binary) on 1023963 rows
+2026-11-25 01:25:07,905 INFO    random_forest: {'precision': 0.9997, 'recall': 0.8849, 'f1': 0.9388, 'macro_f1': 0.9634, 'fpr': 0.0001, 'pr_auc': 0.9512}
+2026-11-25 01:25:07,905 INFO [holdout_BruteForce seed=0] fit lightgbm (binary) on 1023963 rows
+2026-11-25 01:26:03,861 INFO    lightgbm: {'precision': 0.9997, 'recall': 0.8851, 'f1': 0.9389, 'macro_f1': 0.9634, 'fpr': 0.0001, 'pr_auc': 0.9662}
+2026-11-25 01:26:03,861 INFO [holdout_BruteForce seed=0] fit xgboost (binary) on 1023963 rows
+2026-11-25 01:27:09,510 INFO    xgboost: {'precision': 0.9995, 'recall': 0.8853, 'f1': 0.939, 'macro_f1': 0.9635, 'fpr': 0.0001, 'pr_auc': 0.9617}
+2026-11-25 01:27:09,671 INFO [holdout_BruteForce seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 01:27:20,847 INFO    isolation_forest: {'precision': 0.1243, 'recall': 0.0071, 'f1': 0.0134, 'fpr': 0.0105, 'pr_auc': 0.3943}
+2026-11-25 01:27:21,000 INFO [holdout_BruteForce seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 01:28:57,189 INFO    autoencoder: {'precision': 0.7355, 'recall': 0.131, 'f1': 0.2224, 'fpr': 0.01, 'pr_auc': 0.692}
+2026-11-25 01:28:57,347 INFO [holdout_BruteForce seed=0] fit knn on 862485 benign rows
+2026-11-25 01:33:49,939 INFO    knn: {'precision': 0.9414, 'recall': 0.763, 'f1': 0.8428, 'fpr': 0.01, 'pr_auc': 0.9402}
+2026-11-25 01:33:51,626 INFO    hybrid: {'recall': 0.9991, 'f1': 0.9762, 'fpr': 0.0101, 'pr_auc': 0.9972} | control: {'recall': 0.893, 'f1': 0.9202, 'fpr': 0.0101}
+2026-11-25 01:33:51,909 INFO UNSEEN BruteForce detection rate: {'logreg': 0.0, 'random_forest': 0.0, 'lightgbm': 0.0, 'xgboost': 0.0003, 'isolation_forest': 0.0, 'autoencoder': 0.0013, 'knn': 0.9961, 'hybrid': 0.9961, 'control': 0.0656}
+2026-11-25 01:34:07,830 INFO [holdout_WebAttack seed=0] fit logreg (binary) on 1028020 rows
+2026-11-25 01:34:44,102 INFO    logreg: {'precision': 0.9776, 'recall': 0.9594, 'f1': 0.9684, 'macro_f1': 0.9812, 'fpr': 0.0042, 'pr_auc': 0.9928}
+2026-11-25 01:34:44,103 INFO [holdout_WebAttack seed=0] fit random_forest (binary) on 1028020 rows
+2026-11-25 01:39:32,030 INFO    random_forest: {'precision': 0.9995, 'recall': 0.996, 'f1': 0.9978, 'macro_f1': 0.9987, 'fpr': 0.0001, 'pr_auc': 0.9998}
+2026-11-25 01:39:32,030 INFO [holdout_WebAttack seed=0] fit lightgbm (binary) on 1028020 rows
+2026-11-25 01:40:42,623 INFO    lightgbm: {'precision': 0.9995, 'recall': 0.9962, 'f1': 0.9979, 'macro_f1': 0.9987, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-25 01:40:42,623 INFO [holdout_WebAttack seed=0] fit xgboost (binary) on 1028020 rows
+2026-11-25 01:42:03,301 INFO    xgboost: {'precision': 0.9996, 'recall': 0.9962, 'f1': 0.9979, 'macro_f1': 0.9987, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 01:42:03,414 INFO [holdout_WebAttack seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 01:42:14,429 INFO    isolation_forest: {'precision': 0.1243, 'recall': 0.0078, 'f1': 0.0146, 'fpr': 0.0105, 'pr_auc': 0.3761}
+2026-11-25 01:42:14,546 INFO [holdout_WebAttack seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 01:45:13,931 INFO    autoencoder: {'precision': 0.7527, 'recall': 0.1625, 'f1': 0.2672, 'fpr': 0.0103, 'pr_auc': 0.6765}
+2026-11-25 01:45:14,061 INFO [holdout_WebAttack seed=0] fit knn on 862485 benign rows
+2026-11-25 01:50:47,609 INFO    knn: {'precision': 0.9341, 'recall': 0.7384, 'f1': 0.8248, 'fpr': 0.01, 'pr_auc': 0.9339}
+2026-11-25 01:50:49,408 INFO    hybrid: {'recall': 0.998, 'f1': 0.9734, 'fpr': 0.0101, 'pr_auc': 0.9991} | control: {'recall': 0.9999, 'f1': 0.975, 'fpr': 0.0098}
+2026-11-25 01:50:49,729 INFO UNSEEN WebAttack detection rate: {'logreg': 0.0, 'random_forest': 0.0, 'lightgbm': 0.0, 'xgboost': 0.0053, 'isolation_forest': 0.0, 'autoencoder': 0.0, 'knn': 0.4737, 'hybrid': 0.4737, 'control': 0.9947}
+2026-11-25 01:51:06,738 INFO [holdout_Bot seed=0] fit logreg (binary) on 1027691 rows
+2026-11-25 01:51:49,618 INFO    logreg: {'precision': 0.9761, 'recall': 0.9475, 'f1': 0.9616, 'macro_f1': 0.9771, 'fpr': 0.0045, 'pr_auc': 0.9883}
+2026-11-25 01:51:49,618 INFO [holdout_Bot seed=0] fit random_forest (binary) on 1027691 rows
+2026-11-25 01:56:03,686 INFO    random_forest: {'precision': 0.9996, 'recall': 0.9861, 'f1': 0.9928, 'macro_f1': 0.9957, 'fpr': 0.0001, 'pr_auc': 0.998}
+2026-11-25 01:56:03,686 INFO [holdout_Bot seed=0] fit lightgbm (binary) on 1027691 rows
+2026-11-25 01:56:59,182 INFO    lightgbm: {'precision': 0.9996, 'recall': 0.9863, 'f1': 0.9929, 'macro_f1': 0.9958, 'fpr': 0.0001, 'pr_auc': 0.9988}
+2026-11-25 01:56:59,182 INFO [holdout_Bot seed=0] fit xgboost (binary) on 1027691 rows
+2026-11-25 01:58:04,955 INFO    xgboost: {'precision': 0.9996, 'recall': 0.9863, 'f1': 0.9929, 'macro_f1': 0.9958, 'fpr': 0.0001, 'pr_auc': 0.9958}
+2026-11-25 01:58:05,114 INFO [holdout_Bot seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 01:58:16,352 INFO    isolation_forest: {'precision': 0.144, 'recall': 0.009, 'f1': 0.0169, 'fpr': 0.0104, 'pr_auc': 0.4066}
+2026-11-25 01:58:16,503 INFO [holdout_Bot seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 02:00:24,197 INFO    autoencoder: {'precision': 0.8378, 'recall': 0.2641, 'f1': 0.4016, 'fpr': 0.0099, 'pr_auc': 0.7805}
+2026-11-25 02:00:24,352 INFO [holdout_Bot seed=0] fit knn on 862485 benign rows
+2026-11-25 02:05:20,920 INFO    knn: {'precision': 0.9337, 'recall': 0.7314, 'f1': 0.8203, 'fpr': 0.0101, 'pr_auc': 0.9332}
+2026-11-25 02:05:22,760 INFO    hybrid: {'recall': 0.9873, 'f1': 0.9681, 'fpr': 0.0101, 'pr_auc': 0.9979} | control: {'recall': 0.9886, 'f1': 0.9691, 'fpr': 0.01}
+2026-11-25 02:05:23,107 INFO UNSEEN Bot detection rate: {'logreg': 0.0, 'random_forest': 0.0, 'lightgbm': 0.0, 'xgboost': 0.0, 'isolation_forest': 0.0556, 'autoencoder': 0.0583, 'knn': 0.0596, 'hybrid': 0.0596, 'control': 0.145}
+2026-11-25 02:05:40,080 INFO [holdout_Infiltration seed=0] fit logreg (binary) on 1028114 rows
+2026-11-25 02:06:20,770 INFO    logreg: {'precision': 0.9826, 'recall': 0.9662, 'f1': 0.9744, 'macro_f1': 0.9847, 'fpr': 0.0033, 'pr_auc': 0.9958}
+2026-11-25 02:06:20,770 INFO [holdout_Infiltration seed=0] fit random_forest (binary) on 1028114 rows
+2026-11-25 02:11:09,646 INFO    random_forest: {'precision': 0.9996, 'recall': 0.9988, 'f1': 0.9992, 'macro_f1': 0.9995, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-25 02:11:09,646 INFO [holdout_Infiltration seed=0] fit lightgbm (binary) on 1028114 rows
+2026-11-25 02:12:12,401 INFO    lightgbm: {'precision': 0.9996, 'recall': 0.999, 'f1': 0.9993, 'macro_f1': 0.9996, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 02:12:12,401 INFO [holdout_Infiltration seed=0] fit xgboost (binary) on 1028114 rows
+2026-11-25 02:13:18,209 INFO    xgboost: {'precision': 0.9995, 'recall': 0.999, 'f1': 0.9993, 'macro_f1': 0.9996, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 02:13:18,341 INFO [holdout_Infiltration seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 02:13:29,844 INFO    isolation_forest: {'precision': 0.0241, 'recall': 0.0013, 'f1': 0.0025, 'fpr': 0.0104, 'pr_auc': 0.386}
+2026-11-25 02:13:29,980 INFO [holdout_Infiltration seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 02:15:10,245 INFO    autoencoder: {'precision': 0.8089, 'recall': 0.2223, 'f1': 0.3487, 'fpr': 0.0101, 'pr_auc': 0.754}
+2026-11-25 02:15:10,386 INFO [holdout_Infiltration seed=0] fit knn on 862485 benign rows
+2026-11-25 02:20:17,499 INFO    knn: {'precision': 0.9318, 'recall': 0.7127, 'f1': 0.8076, 'fpr': 0.01, 'pr_auc': 0.9316}
+2026-11-25 02:20:19,218 INFO    hybrid: {'recall': 0.9997, 'f1': 0.9743, 'fpr': 0.0101, 'pr_auc': 0.9996} | control: {'recall': 0.9999, 'f1': 0.9745, 'fpr': 0.01}
+2026-11-25 02:20:19,510 INFO UNSEEN Infiltration detection rate: {'logreg': 0.0938, 'random_forest': 0.0, 'lightgbm': 0.0, 'xgboost': 0.0, 'isolation_forest': 0.375, 'autoencoder': 0.9688, 'knn': 0.9688, 'hybrid': 0.9688, 'control': 0.9062}
+2026-11-25 02:20:34,825 INFO [holdout_Heartbleed seed=0] fit logreg (binary) on 1028127 rows
+2026-11-25 02:21:14,326 INFO    logreg: {'precision': 0.9781, 'recall': 0.9616, 'f1': 0.9698, 'macro_f1': 0.982, 'fpr': 0.0041, 'pr_auc': 0.994}
+2026-11-25 02:21:14,327 INFO [holdout_Heartbleed seed=0] fit random_forest (binary) on 1028127 rows
+2026-11-25 02:26:12,017 INFO    random_forest: {'precision': 0.9996, 'recall': 0.9992, 'f1': 0.9994, 'macro_f1': 0.9996, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-25 02:26:12,017 INFO [holdout_Heartbleed seed=0] fit lightgbm (binary) on 1028127 rows
+2026-11-25 02:27:44,604 INFO    lightgbm: {'precision': 0.9995, 'recall': 0.9994, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 02:27:44,605 INFO [holdout_Heartbleed seed=0] fit xgboost (binary) on 1028127 rows
+2026-11-25 02:28:57,243 INFO    xgboost: {'precision': 0.9995, 'recall': 0.9994, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 02:28:57,411 INFO [holdout_Heartbleed seed=0] fit isolation_forest on 862485 benign rows
+2026-11-25 02:29:09,355 INFO    isolation_forest: {'precision': 0.1246, 'recall': 0.0078, 'f1': 0.0147, 'fpr': 0.0105, 'pr_auc': 0.3757}
+2026-11-25 02:29:09,521 INFO [holdout_Heartbleed seed=0] fit autoencoder on 862485 benign rows
+2026-11-25 02:31:41,559 INFO    autoencoder: {'precision': 0.7734, 'recall': 0.1787, 'f1': 0.2903, 'fpr': 0.0101, 'pr_auc': 0.6847}
+2026-11-25 02:31:41,744 INFO [holdout_Heartbleed seed=0] fit knn on 862485 benign rows
+2026-11-25 02:36:41,785 INFO    knn: {'precision': 0.934, 'recall': 0.7392, 'f1': 0.8252, 'fpr': 0.01, 'pr_auc': 0.9342}
+2026-11-25 02:36:43,425 INFO    hybrid: {'recall': 0.9998, 'f1': 0.9742, 'fpr': 0.0101, 'pr_auc': 0.9996} | control: {'recall': 0.9999, 'f1': 0.9745, 'fpr': 0.01}
+2026-11-25 02:36:43,714 INFO UNSEEN Heartbleed detection rate: {'logreg': 0.0, 'random_forest': 0.0, 'lightgbm': 0.0, 'xgboost': 0.0, 'isolation_forest': 0.0909, 'autoencoder': 1.0, 'knn': 1.0, 'hybrid': 1.0, 'control': 1.0}
+2026-11-25 02:36:43,714 INFO done

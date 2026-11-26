@@ -1,0 +1,612 @@
+{
+  "e1": {
+    "multiclass": "/home/wizzol/Desktop/IceptaML/results/e1_in_distribution/20261125T035820Z",
+    "binary": "/home/wizzol/Desktop/IceptaML/results/e1_in_distribution/20261124T214652Z"
+  },
+  "e2": {
+    "run": "/home/wizzol/Desktop/IceptaML/results/e2_family_holdout/20261124T233526Z",
+    "unseen_detection": {
+      "DoS": {
+        "logreg": 0.00046684795929085796,
+        "random_forest": 5.835599491135725e-06,
+        "lightgbm": 0.00947117797411328,
+        "xgboost": 0.14991071532778563,
+        "isolation_forest": 0.011542815793466462,
+        "autoencoder": 0.10523336562365052,
+        "knn": 0.8080379547390903,
+        "hybrid": 0.8097711277879577,
+        "control": 0.9985819493236541
+      },
+      "DDoS": {
+        "logreg": 0.9984966832416976,
+        "random_forest": 0.9895819097379183,
+        "lightgbm": 0.99572132922637,
+        "xgboost": 0.9869852717008505,
+        "isolation_forest": 0.0,
+        "autoencoder": 0.18571743952566677,
+        "knn": 1.0,
+        "hybrid": 1.0,
+        "control": 1.0
+      },
+      "PortScan": {
+        "logreg": 0.05140466228332337,
+        "random_forest": 0.0502092050209205,
+        "lightgbm": 0.06096832038254633,
+        "xgboost": 0.05499103407053198,
+        "isolation_forest": 0.114166168559474,
+        "autoencoder": 0.14823670053795576,
+        "knn": 0.6927674835624626,
+        "hybrid": 0.694560669456067,
+        "control": 0.12731619844590555
+      },
+      "BruteForce": {
+        "logreg": 0.0,
+        "random_forest": 0.0,
+        "lightgbm": 0.0,
+        "xgboost": 0.00028764562059542645,
+        "isolation_forest": 0.0,
+        "autoencoder": 0.0012944052926794189,
+        "knn": 0.9961167841219617,
+        "hybrid": 0.9961167841219617,
+        "control": 0.06558320149575722
+      },
+      "WebAttack": {
+        "logreg": 0.0,
+        "random_forest": 0.0,
+        "lightgbm": 0.0,
+        "xgboost": 0.005263157894736842,
+        "isolation_forest": 0.0,
+        "autoencoder": 0.0,
+        "knn": 0.47368421052631576,
+        "hybrid": 0.47368421052631576,
+        "control": 0.9947368421052631
+      },
+      "Bot": {
+        "logreg": 0.0,
+        "random_forest": 0.0,
+        "lightgbm": 0.0,
+        "xgboost": 0.0,
+        "isolation_forest": 0.05555555555555555,
+        "autoencoder": 0.058265582655826556,
+        "knn": 0.05962059620596206,
+        "hybrid": 0.05962059620596206,
+        "control": 0.14498644986449866
+      },
+      "Infiltration": {
+        "logreg": 0.09375,
+        "random_forest": 0.0,
+        "lightgbm": 0.0,
+        "xgboost": 0.0,
+        "isolation_forest": 0.375,
+        "autoencoder": 0.96875,
+        "knn": 0.96875,
+        "hybrid": 0.96875,
+        "control": 0.90625
+      },
+      "Heartbleed": {
+        "logreg": 0.0,
+        "random_forest": 0.0,
+        "lightgbm": 0.0,
+        "xgboost": 0.0,
+        "isolation_forest": 0.09090909090909091,
+        "autoencoder": 1.0,
+        "knn": 1.0,
+        "hybrid": 1.0,
+        "control": 1.0
+      }
+    },
+    "unseen_detection_sd": {
+      "DoS": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      },
+      "DDoS": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      },
+      "PortScan": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      },
+      "BruteForce": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      },
+      "WebAttack": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      },
+      "Bot": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      },
+      "Infiltration": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      },
+      "Heartbleed": {
+        "logreg": NaN,
+        "random_forest": NaN,
+        "lightgbm": NaN,
+        "xgboost": NaN,
+        "isolation_forest": NaN,
+        "autoencoder": NaN,
+        "knn": NaN,
+        "hybrid": NaN,
+        "control": NaN
+      }
+    },
+    "benign_fpr": {
+      "DoS": {
+        "logreg": 0.0003478236673136187,
+        "random_forest": 7.304297013585992e-05,
+        "lightgbm": 4.8695313423906614e-05,
+        "xgboost": 7.99994434821323e-05,
+        "isolation_forest": 0.010559926539641464,
+        "autoencoder": 0.010062538695382988,
+        "knn": 0.010045147512017308,
+        "hybrid": 0.010086886352094942,
+        "control": 0.010267754659098023
+      },
+      "DDoS": {
+        "logreg": 0.004034754540837977,
+        "random_forest": 5.913002344331518e-05,
+        "lightgbm": 7.99994434821323e-05,
+        "xgboost": 8.347768015526848e-05,
+        "isolation_forest": 0.010532100646256374,
+        "autoencoder": 0.010132103428845712,
+        "knn": 0.010055582222036716,
+        "hybrid": 0.010159929322230803,
+        "control": 0.010003408671939674
+      },
+      "PortScan": {
+        "logreg": 0.003746060896967673,
+        "random_forest": 0.0,
+        "lightgbm": 3.4782366731361867e-06,
+        "xgboost": 3.4782366731361867e-06,
+        "isolation_forest": 0.010532100646256374,
+        "autoencoder": 0.009926887465130678,
+        "knn": 0.010031234565324763,
+        "hybrid": 0.010038191038671035,
+        "control": 0.010066016932056126
+      },
+      "BruteForce": {
+        "logreg": 0.0013912946692544747,
+        "random_forest": 6.260826011645136e-05,
+        "lightgbm": 5.913002344331518e-05,
+        "xgboost": 8.695591682840467e-05,
+        "isolation_forest": 0.010532100646256374,
+        "autoencoder": 0.009958191595188903,
+        "knn": 0.010045147512017308,
+        "hybrid": 0.010100799298787487,
+        "control": 0.010146016375538257
+      },
+      "WebAttack": {
+        "logreg": 0.004236492267879876,
+        "random_forest": 8.695591682840467e-05,
+        "lightgbm": 8.695591682840467e-05,
+        "xgboost": 8.347768015526848e-05,
+        "isolation_forest": 0.010532100646256374,
+        "autoencoder": 0.010278189369117433,
+        "knn": 0.010038191038671035,
+        "hybrid": 0.010118190482153167,
+        "control": 0.009843409784975408
+      },
+      "Bot": {
+        "logreg": 0.0044973600183650896,
+        "random_forest": 7.652120680899611e-05,
+        "lightgbm": 7.304297013585992e-05,
+        "xgboost": 7.99994434821323e-05,
+        "isolation_forest": 0.010375579995965245,
+        "autoencoder": 0.00992340922845754,
+        "knn": 0.010076451642075534,
+        "hybrid": 0.010146016375538257,
+        "control": 0.010048625748690443
+      },
+      "Infiltration": {
+        "logreg": 0.0032799771827674244,
+        "random_forest": 7.652120680899611e-05,
+        "lightgbm": 7.99994434821323e-05,
+        "xgboost": 8.695591682840467e-05,
+        "isolation_forest": 0.010410362362696607,
+        "autoencoder": 0.010093842825441214,
+        "knn": 0.010017321618632218,
+        "hybrid": 0.010093842825441214,
+        "control": 0.010020799855305355
+      },
+      "Heartbleed": {
+        "logreg": 0.004135623404358926,
+        "random_forest": 7.99994434821323e-05,
+        "lightgbm": 9.391239017467705e-05,
+        "xgboost": 8.695591682840467e-05,
+        "isolation_forest": 0.010532100646256374,
+        "autoencoder": 0.010055582222036716,
+        "knn": 0.010038191038671035,
+        "hybrid": 0.010128625192172577,
+        "control": 0.010013843381959082
+      }
+    }
+  },
+  "e3": "/home/wizzol/Desktop/IceptaML/results/e3_temporal/20261125T013646Z",
+  "e4": "/home/wizzol/Desktop/IceptaML/results/e4_adaptive/20261125T021955Z",
+  "e5": "/home/wizzol/Desktop/IceptaML/results/e5_ablations/20261125T030258Z",
+  "u1": {
+    "run": "/home/wizzol/Desktop/IceptaML/results/u1_unsw_official/20261126T140652Z",
+    "as_published": {
+      "overlap": [
+        1037,
+        1045,
+        1044
+      ]
+    },
+    "leakage_controlled": {
+      "overlap": [
+        0,
+        0,
+        0
+      ]
+    },
+    "leakage_controlled_no_ttl": {
+      "overlap": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "u2": {
+    "run": "/home/wizzol/Desktop/IceptaML/results/u2_unsw_family_holdout/20261126T145630Z",
+    "unseen_detection": {
+      "Analysis": {
+        "logreg": 0.8700787401574804,
+        "random_forest": 0.8297244094488189,
+        "lightgbm": 0.8226706036745407,
+        "xgboost": 0.8248031496062992,
+        "isolation_forest": 0.0018044619422572178,
+        "autoencoder": 0.7934711286089239,
+        "knn": 0.6802821522309711,
+        "hybrid": 0.8385826771653543,
+        "control": 0.8238188976377954
+      },
+      "Backdoor": {
+        "logreg": 0.976595744680851,
+        "random_forest": 0.999468085106383,
+        "lightgbm": 0.999113475177305,
+        "xgboost": 0.9989361702127658,
+        "isolation_forest": 0.0005319148936170213,
+        "autoencoder": 0.8347517730496454,
+        "knn": 0.7450354609929078,
+        "hybrid": 0.999113475177305,
+        "control": 0.999468085106383
+      },
+      "DoS": {
+        "logreg": 0.9482424242424243,
+        "random_forest": 0.9835757575757574,
+        "lightgbm": 0.9838787878787878,
+        "xgboost": 0.9826666666666667,
+        "isolation_forest": 0.0012727272727272728,
+        "autoencoder": 0.4595151515151515,
+        "knn": 0.530060606060606,
+        "hybrid": 0.9852121212121213,
+        "control": 0.9860000000000001
+      },
+      "Exploits": {
+        "logreg": 0.8751184661369104,
+        "random_forest": 0.9623338436490001,
+        "lightgbm": 0.9585915287599329,
+        "xgboost": 0.9555174843867706,
+        "isolation_forest": 0.00034021044446064496,
+        "autoencoder": 0.2649267332507108,
+        "knn": 0.5146168987387912,
+        "hybrid": 0.9622001895458191,
+        "control": 0.9617141746251611
+      },
+      "Fuzzers": {
+        "logreg": 0.29866412213740456,
+        "random_forest": 0.20257633587786258,
+        "lightgbm": 0.1801367684478372,
+        "xgboost": 0.18093193384223918,
+        "isolation_forest": 0.0028944020356234095,
+        "autoencoder": 0.1064090330788804,
+        "knn": 0.1108619592875318,
+        "hybrid": 0.20562977099236637,
+        "control": 0.22065839694656486
+      },
+      "Generic": {
+        "logreg": 0.7831293591262009,
+        "random_forest": 0.9973680747466772,
+        "lightgbm": 0.9973680747466771,
+        "xgboost": 0.9906127999298153,
+        "isolation_forest": 0.19204281265078738,
+        "autoencoder": 0.8523489932885906,
+        "knn": 0.8969162609115234,
+        "hybrid": 0.9981576523226741,
+        "control": 0.9978944597973417
+      },
+      "Reconnaissance": {
+        "logreg": 0.9247322590331298,
+        "random_forest": 0.9029793480799385,
+        "lightgbm": 0.9493544189770793,
+        "xgboost": 0.8912020818736863,
+        "isolation_forest": 0.00020018016214593134,
+        "autoencoder": 0.17352283722016482,
+        "knn": 0.1872351783271611,
+        "hybrid": 0.9504887732292396,
+        "control": 0.9613318653454775
+      },
+      "Shellcode": {
+        "logreg": 0.9597069597069597,
+        "random_forest": 0.9391025641025642,
+        "lightgbm": 0.9404761904761904,
+        "xgboost": 0.9395604395604394,
+        "isolation_forest": 0.0,
+        "autoencoder": 0.006868131868131868,
+        "knn": 0.01945970695970696,
+        "hybrid": 0.94253663003663,
+        "control": 0.9471153846153846
+      },
+      "Worms": {
+        "logreg": 0.9668615984405458,
+        "random_forest": 1.0,
+        "lightgbm": 0.9980506822612085,
+        "xgboost": 0.9980506822612085,
+        "isolation_forest": 0.0,
+        "autoencoder": 0.1793372319688109,
+        "knn": 0.3781676413255361,
+        "hybrid": 0.9980506822612085,
+        "control": 0.9980506822612085
+      }
+    },
+    "unseen_detection_sd": {
+      "Analysis": {
+        "logreg": 0.0008523872084492491,
+        "random_forest": 0.0014763779527559029,
+        "lightgbm": 0.0011365162779323323,
+        "xgboost": 0.0008523872084492491,
+        "isolation_forest": 0.0007517348580964305,
+        "autoencoder": 0.008180746482802927,
+        "knn": 0.026839295722173053,
+        "hybrid": 0.0019685039370078705,
+        "control": 0.0004921259842519676
+      },
+      "Backdoor": {
+        "logreg": 0.001842607242094537,
+        "random_forest": 0.0,
+        "lightgbm": 0.00030710120701576683,
+        "xgboost": 0.0009213036210473006,
+        "isolation_forest": 0.0005319148936170213,
+        "autoencoder": 0.005978622446839486,
+        "knn": 0.021038113824391736,
+        "hybrid": 0.00030710120701576683,
+        "control": 0.0
+      },
+      "DoS": {
+        "logreg": 0.00037848472717570204,
+        "random_forest": 0.0013646460908118322,
+        "lightgbm": 0.000734809433514029,
+        "xgboost": 0.000819863591422357,
+        "isolation_forest": 0.0007272727272727272,
+        "autoencoder": 0.00862311583603996,
+        "knn": 0.019419963600014693,
+        "hybrid": 0.0007348094335140793,
+        "control": 0.0004810456929208084
+      },
+      "Exploits": {
+        "logreg": 0.00309963136229462,
+        "random_forest": 0.00195696459168529,
+        "lightgbm": 0.005256928778182661,
+        "xgboost": 0.005233539578410328,
+        "isolation_forest": 0.00018705261498311892,
+        "autoencoder": 0.019925563379291706,
+        "knn": 0.03286684435397018,
+        "hybrid": 0.004160380692858715,
+        "control": 0.003961673793621252
+      },
+      "Fuzzers": {
+        "logreg": 0.0009102473295962995,
+        "random_forest": 0.0013178652019974384,
+        "lightgbm": 0.0020383549580168117,
+        "xgboost": 0.004148934989665695,
+        "isolation_forest": 0.0005751635279906209,
+        "autoencoder": 0.0021739885868368343,
+        "knn": 0.0052572641331703005,
+        "hybrid": 0.004374508305217593,
+        "control": 0.003114328992436551
+      },
+      "Generic": {
+        "logreg": 0.035883335326864836,
+        "random_forest": 0.00022793141302390388,
+        "lightgbm": 0.0006963419689602515,
+        "xgboost": 0.005639223590160147,
+        "isolation_forest": 0.1846136729907487,
+        "autoencoder": 0.017574876720406935,
+        "knn": 0.003229698668105432,
+        "hybrid": 0.00013159626266612268,
+        "control": 0.000603049834840859
+      },
+      "Reconnaissance": {
+        "logreg": 0.0008007206485837193,
+        "random_forest": 0.007866044596780376,
+        "lightgbm": 0.012191284138592775,
+        "xgboost": 0.020743291999177942,
+        "isolation_forest": 0.00010009008107296567,
+        "autoencoder": 0.0025168890951913162,
+        "knn": 0.007429848813757635,
+        "hybrid": 0.011936485301428743,
+        "control": 0.008231965494588996
+      },
+      "Shellcode": {
+        "logreg": 0.0019826588914478834,
+        "random_forest": 0.008532346682044029,
+        "lightgbm": 0.0007930635565791534,
+        "xgboost": 0.005621808222439849,
+        "isolation_forest": 0.0,
+        "autoencoder": 0.0031473734168652747,
+        "knn": 0.00220779550389033,
+        "hybrid": 0.0007930635565791534,
+        "control": 0.001817136889467432
+      },
+      "Worms": {
+        "logreg": 0.0033763173636819897,
+        "random_forest": 0.0,
+        "lightgbm": 0.003376317363682054,
+        "xgboost": 0.003376317363682054,
+        "isolation_forest": 0.0,
+        "autoencoder": 0.014717026189611597,
+        "knn": 0.030009365142964234,
+        "hybrid": 0.003376317363682054,
+        "control": 0.003376317363682054
+      }
+    },
+    "benign_fpr": {
+      "Analysis": {
+        "logreg": 0.13980371306568218,
+        "random_forest": 0.07295566680648892,
+        "lightgbm": 0.06173317132806378,
+        "xgboost": 0.06467009124343827,
+        "isolation_forest": 0.010638831123221627,
+        "autoencoder": 0.010230439709252125,
+        "knn": 0.009996749681079999,
+        "hybrid": 0.07202179640866042,
+        "control": 0.07161351404704551
+      },
+      "Backdoor": {
+        "logreg": 0.14209890121550717,
+        "random_forest": 0.07295569857793306,
+        "lightgbm": 0.06315246548418746,
+        "xgboost": 0.06451429633238587,
+        "isolation_forest": 0.010502678017946123,
+        "autoencoder": 0.010463698484521807,
+        "knn": 0.009996736057481782,
+        "hybrid": 0.07371345580668946,
+        "control": 0.07227443811591334
+      },
+      "DoS": {
+        "logreg": 0.13706147206431787,
+        "random_forest": 0.07182784389161063,
+        "lightgbm": 0.06276347089278857,
+        "xgboost": 0.06455297146983648,
+        "isolation_forest": 0.010502678017946123,
+        "autoencoder": 0.009491261861745821,
+        "knn": 0.010016159911114752,
+        "hybrid": 0.07328551360587564,
+        "control": 0.0721576043997328
+      },
+      "Exploits": {
+        "logreg": 0.11685345670232052,
+        "random_forest": 0.06474764585959897,
+        "lightgbm": 0.056889626512364365,
+        "xgboost": 0.05932099056669619,
+        "isolation_forest": 0.010483285948471067,
+        "autoencoder": 0.00949122099095117,
+        "knn": 0.010055107507815924,
+        "hybrid": 0.06706165397677032,
+        "control": 0.06620587855121463
+      },
+      "Fuzzers": {
+        "logreg": 0.055781654268770166,
+        "random_forest": 0.01396512231222196,
+        "lightgbm": 0.010561185513555893,
+        "xgboost": 0.010580568521821756,
+        "isolation_forest": 0.010502678017946123,
+        "autoencoder": 0.009821766978243175,
+        "knn": 0.01003553382003011,
+        "hybrid": 0.020694151906368533,
+        "control": 0.01929421798470692
+      },
+      "Generic": {
+        "logreg": 0.1391423213337961,
+        "random_forest": 0.07328661226252546,
+        "lightgbm": 0.0628030359485195,
+        "xgboost": 0.06416440820762266,
+        "isolation_forest": 0.010736095675864076,
+        "autoencoder": 0.010016405059600034,
+        "knn": 0.009860687378602991,
+        "hybrid": 0.07287779891113809,
+        "control": 0.07237228374289732
+      },
+      "Reconnaissance": {
+        "logreg": 0.12119056019937584,
+        "random_forest": 0.0710303445003465,
+        "lightgbm": 0.062122020685840156,
+        "xgboost": 0.06375588068480868,
+        "isolation_forest": 0.010211025145676194,
+        "autoencoder": 0.010171972931871776,
+        "knn": 0.009938341909626459,
+        "hybrid": 0.07258573736906297,
+        "control": 0.07194392853873711
+      },
+      "Shellcode": {
+        "logreg": 0.14075676214323082,
+        "random_forest": 0.07262531144786179,
+        "lightgbm": 0.06155768924161966,
+        "xgboost": 0.06323020182036908,
+        "isolation_forest": 0.010619425442862124,
+        "autoencoder": 0.009666308107470937,
+        "knn": 0.009977275882729413,
+        "hybrid": 0.07202138776428278,
+        "control": 0.07130203776340167
+      },
+      "Worms": {
+        "logreg": 0.1427406783379577,
+        "random_forest": 0.0735001520401042,
+        "lightgbm": 0.06375572635183566,
+        "xgboost": 0.06474778660711507,
+        "isolation_forest": 0.010599928946990356,
+        "autoencoder": 0.010211102172311243,
+        "knn": 0.009977275882729413,
+        "hybrid": 0.07441390855931376,
+        "control": 0.07400575797300214
+      }
+    }
+  }
+}

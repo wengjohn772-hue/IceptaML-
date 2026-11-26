@@ -1,0 +1,44 @@
+2026-11-25 03:19:55,388 INFO run dir /home/wizzol/Desktop/IceptaML/results/e4_adaptive/20261125T021955Z
+2026-11-25 03:20:11,032 INFO [static_Mon+Tue_to_Wed+Thu+Fri seed=0] fit random_forest (binary) on 517691 rows
+2026-11-25 03:21:09,685 INFO    random_forest: {'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'macro_f1': 0.4278, 'fpr': 0.0, 'pr_auc': 0.5519}
+2026-11-25 03:21:09,685 INFO [static_Mon+Tue_to_Wed+Thu+Fri seed=0] fit lightgbm (binary) on 517691 rows
+2026-11-25 03:21:47,668 INFO    lightgbm: {'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'macro_f1': 0.4278, 'fpr': 0.0, 'pr_auc': 0.3927}
+2026-11-25 03:21:47,757 INFO [static_Mon+Tue_to_Wed+Thu+Fri seed=0] fit knn on 512129 benign rows
+2026-11-25 03:30:09,920 INFO    knn: {'precision': 0.9277, 'recall': 0.877, 'f1': 0.9016, 'fpr': 0.0231, 'pr_auc': 0.9087}
+2026-11-25 03:30:15,321 INFO    hybrid: {'recall': 0.877, 'f1': 0.9016, 'fpr': 0.0231, 'pr_auc': 0.9105} | control: {'recall': 0.0328, 'f1': 0.0597, 'fpr': 0.0216}
+2026-11-25 03:30:29,751 INFO [sliding_Tue_to_Wed seed=0] fit random_forest (binary) on 237403 rows
+2026-11-25 03:30:49,782 INFO    random_forest: {'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'macro_f1': 0.3854, 'fpr': 0.0, 'pr_auc': 0.4283}
+2026-11-25 03:30:49,782 INFO [sliding_Tue_to_Wed seed=0] fit lightgbm (binary) on 237403 rows
+2026-11-25 03:31:02,782 INFO    lightgbm: {'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'macro_f1': 0.3854, 'fpr': 0.0, 'pr_auc': 0.4776}
+2026-11-25 03:31:02,823 INFO [sliding_Tue_to_Wed seed=0] fit knn on 231841 benign rows
+2026-11-25 03:34:38,853 INFO    knn: {'precision': 0.9584, 'recall': 0.9426, 'f1': 0.9504, 'fpr': 0.0243, 'pr_auc': 0.9398}
+2026-11-25 03:34:40,728 INFO    hybrid: {'recall': 0.9426, 'f1': 0.9504, 'fpr': 0.0243, 'pr_auc': 0.9409} | control: {'recall': 0.0282, 'f1': 0.0533, 'fpr': 0.0169}
+2026-11-25 03:34:55,124 INFO [cumulative_Mon+Tue+Wed_to_Thu seed=0] fit random_forest (binary) on 885192 rows
+2026-11-25 03:38:24,891 INFO    random_forest: {'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'macro_f1': 0.4998, 'fpr': 0.0, 'pr_auc': 0.1054}
+2026-11-25 03:38:24,891 INFO [cumulative_Mon+Tue+Wed_to_Thu seed=0] fit lightgbm (binary) on 885192 rows
+2026-11-25 03:39:13,417 INFO    lightgbm: {'precision': 1.0, 'recall': 0.0045, 'f1': 0.009, 'macro_f1': 0.5043, 'fpr': 0.0, 'pr_auc': 0.1992}
+2026-11-25 03:39:13,504 INFO [cumulative_Mon+Tue+Wed_to_Thu seed=0] fit knn on 742531 benign rows
+2026-11-25 03:43:04,656 INFO    knn: {'precision': 0.0134, 'recall': 0.545, 'f1': 0.0262, 'fpr': 0.0341, 'pr_auc': 0.0166}
+2026-11-25 03:43:05,829 INFO    hybrid: {'recall': 0.5495, 'f1': 0.0264, 'fpr': 0.0341, 'pr_auc': 0.0177} | control: {'recall': 0.964, 'f1': 0.0704, 'fpr': 0.0217}
+2026-11-25 03:43:13,153 INFO [sliding_Wed_to_Thu seed=0] fit random_forest (binary) on 367501 rows
+2026-11-25 03:44:24,123 INFO    random_forest: {'precision': 0.5, 'recall': 0.0135, 'f1': 0.0263, 'macro_f1': 0.5129, 'fpr': 0.0, 'pr_auc': 0.1001}
+2026-11-25 03:44:24,123 INFO [sliding_Wed_to_Thu seed=0] fit lightgbm (binary) on 367501 rows
+2026-11-25 03:44:44,947 INFO    lightgbm: {'precision': 0.4444, 'recall': 0.018, 'f1': 0.0346, 'macro_f1': 0.5171, 'fpr': 0.0, 'pr_auc': 0.1565}
+2026-11-25 03:44:44,985 INFO [sliding_Wed_to_Thu seed=0] fit knn on 230403 benign rows
+2026-11-25 03:47:23,390 INFO    knn: {'precision': 0.0125, 'recall': 0.5541, 'f1': 0.0244, 'fpr': 0.0374, 'pr_auc': 0.0264}
+2026-11-25 03:47:24,685 INFO    hybrid: {'recall': 0.5721, 'f1': 0.0252, 'fpr': 0.0374, 'pr_auc': 0.0345} | control: {'recall': 0.6532, 'f1': 0.1115, 'fpr': 0.0086}
+2026-11-25 03:47:40,997 INFO [cumulative_Mon+Tue+Wed+Thu_to_Fri seed=0] fit random_forest (binary) on 1093698 rows
+2026-11-25 03:53:25,375 INFO    random_forest: {'precision': 1.0, 'recall': 0.8875, 'f1': 0.9404, 'macro_f1': 0.9594, 'fpr': 0.0, 'pr_auc': 0.9928}
+2026-11-25 03:53:25,375 INFO [cumulative_Mon+Tue+Wed+Thu_to_Fri seed=0] fit lightgbm (binary) on 1093698 rows
+2026-11-25 03:54:16,641 INFO    lightgbm: {'precision': 0.9474, 'recall': 0.0002, 'f1': 0.0004, 'macro_f1': 0.4183, 'fpr': 0.0, 'pr_auc': 0.9961}
+2026-11-25 03:54:16,783 INFO [cumulative_Mon+Tue+Wed+Thu_to_Fri seed=0] fit knn on 950860 benign rows
+2026-11-25 03:59:03,014 INFO    knn: {'precision': 0.9632, 'recall': 0.9876, 'f1': 0.9752, 'fpr': 0.0148, 'pr_auc': 0.9716}
+2026-11-25 03:59:04,622 INFO    hybrid: {'recall': 0.9876, 'f1': 0.9752, 'fpr': 0.0148, 'pr_auc': 0.9724} | control: {'recall': 0.9847, 'f1': 0.9757, 'fpr': 0.0133}
+2026-11-25 03:59:11,870 INFO [sliding_Thu_to_Fri seed=0] fit random_forest (binary) on 208505 rows
+2026-11-25 03:59:38,307 INFO    random_forest: {'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'macro_f1': 0.4181, 'fpr': 0.0, 'pr_auc': 0.9744}
+2026-11-25 03:59:38,308 INFO [sliding_Thu_to_Fri seed=0] fit lightgbm (binary) on 208505 rows
+2026-11-25 03:59:53,055 INFO    lightgbm: {'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'macro_f1': 0.4181, 'fpr': 0.0001, 'pr_auc': 0.9652}
+2026-11-25 03:59:53,094 INFO [sliding_Thu_to_Fri seed=0] fit knn on 208327 benign rows
+2026-11-25 04:02:48,729 INFO    knn: {'precision': 0.9516, 'recall': 0.9823, 'f1': 0.9667, 'fpr': 0.0196, 'pr_auc': 0.9542}
+2026-11-25 04:02:50,160 INFO    hybrid: {'recall': 0.9823, 'f1': 0.9666, 'fpr': 0.0196, 'pr_auc': 0.9589} | control: {'recall': 0.9528, 'f1': 0.9562, 'fpr': 0.0157}
+2026-11-25 04:02:53,062 INFO done

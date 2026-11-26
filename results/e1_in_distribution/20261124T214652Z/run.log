@@ -1,0 +1,71 @@
+2026-11-24 22:46:52,555 INFO run dir /home/wizzol/Desktop/IceptaML/results/e1_in_distribution/20261124T214652Z
+2026-11-24 22:47:12,597 INFO [binary seed=0] fit logreg (binary) on 1028134 rows
+2026-11-24 22:47:53,417 INFO    logreg: {'precision': 0.9776, 'recall': 0.9614, 'f1': 0.9694, 'macro_f1': 0.9818, 'fpr': 0.0042, 'pr_auc': 0.9941}
+2026-11-24 22:47:53,417 INFO [binary seed=0] fit random_forest (binary) on 1028134 rows
+2026-11-24 22:53:07,592 INFO    random_forest: {'precision': 0.9997, 'recall': 0.9993, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-24 22:53:07,592 INFO [binary seed=0] fit lightgbm (binary) on 1028134 rows
+2026-11-24 22:54:24,590 INFO    lightgbm: {'precision': 0.9995, 'recall': 0.9995, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-24 22:54:24,590 INFO [binary seed=0] fit xgboost (binary) on 1028134 rows
+2026-11-24 22:55:38,657 INFO    xgboost: {'precision': 0.9996, 'recall': 0.9996, 'f1': 0.9996, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-24 22:55:38,778 INFO [binary seed=0] fit isolation_forest on 862485 benign rows
+2026-11-24 22:55:59,489 INFO    isolation_forest: {'precision': 0.1243, 'recall': 0.0078, 'f1': 0.0147, 'fpr': 0.0105, 'pr_auc': 0.3756}
+2026-11-24 22:55:59,614 INFO [binary seed=0] fit autoencoder on 862485 benign rows
+2026-11-24 22:58:06,612 INFO    autoencoder: {'precision': 0.5956, 'recall': 0.0782, 'f1': 0.1382, 'fpr': 0.0102, 'pr_auc': 0.6262}
+2026-11-24 22:58:06,736 INFO [binary seed=0] fit knn on 862485 benign rows
+2026-11-24 23:05:18,532 INFO    knn: {'precision': 0.934, 'recall': 0.7391, 'f1': 0.8252, 'fpr': 0.01, 'pr_auc': 0.9341}
+2026-11-24 23:05:20,138 INFO    hybrid: {'recall': 0.9997, 'f1': 0.9741, 'fpr': 0.0101, 'pr_auc': 0.9996} | control: {'recall': 0.9999, 'f1': 0.9747, 'fpr': 0.01}
+2026-11-24 23:05:29,971 INFO [multiclass seed=0] fit logreg (multiclass) on 1028134 rows
+2026-11-24 23:06:46,029 INFO    logreg: {'precision': 0.9196, 'recall': 0.9991, 'f1': 0.9577, 'macro_f1': 0.9746, 'fpr': 0.0168, 'pr_auc': 0.9961}
+2026-11-24 23:06:46,029 INFO [multiclass seed=0] fit random_forest (multiclass) on 1028134 rows
+2026-11-24 23:08:47,369 INFO    random_forest: {'precision': 0.9991, 'recall': 0.9996, 'f1': 0.9994, 'macro_f1': 0.9996, 'fpr': 0.0002, 'pr_auc': 0.9998}
+2026-11-24 23:08:47,369 INFO [multiclass seed=0] fit lightgbm (multiclass) on 1028134 rows
+2026-11-24 23:20:24,772 INFO    lightgbm: {'precision': 0.2152, 'recall': 0.9351, 'f1': 0.3499, 'macro_f1': 0.4292, 'fpr': 0.6549, 'pr_auc': 0.2117}
+2026-11-24 23:20:24,846 INFO [multiclass seed=0] fit xgboost (multiclass) on 1028134 rows
+2026-11-24 23:27:25,782 INFO    xgboost: {'precision': 0.9993, 'recall': 0.9997, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-24 23:27:42,169 INFO [binary seed=1] fit logreg (binary) on 1028145 rows
+2026-11-24 23:28:22,416 INFO    logreg: {'precision': 0.9771, 'recall': 0.961, 'f1': 0.969, 'macro_f1': 0.9815, 'fpr': 0.0043, 'pr_auc': 0.9942}
+2026-11-24 23:28:22,416 INFO [binary seed=1] fit random_forest (binary) on 1028145 rows
+2026-11-24 23:32:29,123 INFO    random_forest: {'precision': 0.9997, 'recall': 0.9994, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-24 23:32:29,123 INFO [binary seed=1] fit lightgbm (binary) on 1028145 rows
+2026-11-24 23:33:30,608 INFO    lightgbm: {'precision': 0.9997, 'recall': 0.9995, 'f1': 0.9996, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-24 23:33:30,608 INFO [binary seed=1] fit xgboost (binary) on 1028145 rows
+2026-11-24 23:34:39,356 INFO    xgboost: {'precision': 0.9996, 'recall': 0.9996, 'f1': 0.9996, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-24 23:34:39,517 INFO [binary seed=1] fit isolation_forest on 862496 benign rows
+2026-11-24 23:35:00,294 INFO    isolation_forest: {'precision': 0.0261, 'recall': 0.0014, 'f1': 0.0027, 'fpr': 0.0101, 'pr_auc': 0.3729}
+2026-11-24 23:35:00,447 INFO [binary seed=1] fit autoencoder on 862496 benign rows
+2026-11-24 23:36:59,138 INFO    autoencoder: {'precision': 0.817, 'recall': 0.2311, 'f1': 0.3603, 'fpr': 0.0099, 'pr_auc': 0.779}
+2026-11-24 23:36:59,294 INFO [binary seed=1] fit knn on 862496 benign rows
+2026-11-24 23:44:25,465 INFO    knn: {'precision': 0.9315, 'recall': 0.6959, 'f1': 0.7967, 'fpr': 0.0098, 'pr_auc': 0.9328}
+2026-11-24 23:44:27,340 INFO    hybrid: {'recall': 0.9996, 'f1': 0.9747, 'fpr': 0.0099, 'pr_auc': 0.9997} | control: {'recall': 1.0, 'f1': 0.9734, 'fpr': 0.0105}
+2026-11-24 23:44:36,078 INFO [multiclass seed=1] fit logreg (multiclass) on 1028145 rows
+2026-11-24 23:46:16,598 INFO    logreg: {'precision': 0.9101, 'recall': 0.9992, 'f1': 0.9526, 'macro_f1': 0.9715, 'fpr': 0.0189, 'pr_auc': 0.9953}
+2026-11-24 23:46:16,598 INFO [multiclass seed=1] fit random_forest (multiclass) on 1028145 rows
+2026-11-24 23:48:03,649 INFO    random_forest: {'precision': 0.9993, 'recall': 0.9997, 'f1': 0.9995, 'macro_f1': 0.9997, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-24 23:48:03,650 INFO [multiclass seed=1] fit lightgbm (multiclass) on 1028145 rows
+2026-11-24 23:56:41,615 INFO    lightgbm: {'precision': 0.6716, 'recall': 0.9834, 'f1': 0.7981, 'macro_f1': 0.8741, 'fpr': 0.0924, 'pr_auc': 0.6631}
+2026-11-24 23:56:41,616 INFO [multiclass seed=1] fit xgboost (multiclass) on 1028145 rows
+2026-11-25 00:03:31,678 INFO    xgboost: {'precision': 0.9993, 'recall': 0.9998, 'f1': 0.9996, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 00:03:47,126 INFO [binary seed=2] fit logreg (binary) on 1028150 rows
+2026-11-25 00:04:26,008 INFO    logreg: {'precision': 0.9774, 'recall': 0.9633, 'f1': 0.9703, 'macro_f1': 0.9823, 'fpr': 0.0043, 'pr_auc': 0.9947}
+2026-11-25 00:04:26,008 INFO [binary seed=2] fit random_forest (binary) on 1028150 rows
+2026-11-25 00:08:46,690 INFO    random_forest: {'precision': 0.9997, 'recall': 0.9995, 'f1': 0.9996, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-25 00:08:46,690 INFO [binary seed=2] fit lightgbm (binary) on 1028150 rows
+2026-11-25 00:09:43,091 INFO    lightgbm: {'precision': 0.9996, 'recall': 0.9998, 'f1': 0.9997, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 00:09:43,092 INFO [binary seed=2] fit xgboost (binary) on 1028150 rows
+2026-11-25 00:10:54,914 INFO    xgboost: {'precision': 0.9996, 'recall': 0.9997, 'f1': 0.9997, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 00:10:55,043 INFO [binary seed=2] fit isolation_forest on 862501 benign rows
+2026-11-25 00:11:16,703 INFO    isolation_forest: {'precision': 0.0614, 'recall': 0.0034, 'f1': 0.0064, 'fpr': 0.0098, 'pr_auc': 0.384}
+2026-11-25 00:11:16,832 INFO [binary seed=2] fit autoencoder on 862501 benign rows
+2026-11-25 00:13:05,534 INFO    autoencoder: {'precision': 0.8269, 'recall': 0.239, 'f1': 0.3709, 'fpr': 0.0096, 'pr_auc': 0.6742}
+2026-11-25 00:13:05,660 INFO [binary seed=2] fit knn on 862501 benign rows
+2026-11-25 00:20:15,940 INFO    knn: {'precision': 0.9341, 'recall': 0.7181, 'f1': 0.812, 'fpr': 0.0097, 'pr_auc': 0.9335}
+2026-11-25 00:20:17,827 INFO    hybrid: {'recall': 0.9998, 'f1': 0.975, 'fpr': 0.0098, 'pr_auc': 0.9998} | control: {'recall': 1.0, 'f1': 0.9747, 'fpr': 0.01}
+2026-11-25 00:20:26,772 INFO [multiclass seed=2] fit logreg (multiclass) on 1028150 rows
+2026-11-25 00:21:40,109 INFO    logreg: {'precision': 0.9047, 'recall': 0.9989, 'f1': 0.9495, 'macro_f1': 0.9696, 'fpr': 0.0202, 'pr_auc': 0.9933}
+2026-11-25 00:21:40,110 INFO [multiclass seed=2] fit random_forest (multiclass) on 1028150 rows
+2026-11-25 00:23:26,668 INFO    random_forest: {'precision': 0.9994, 'recall': 0.9997, 'f1': 0.9996, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 0.9999}
+2026-11-25 00:23:26,668 INFO [multiclass seed=2] fit lightgbm (multiclass) on 1028150 rows
+2026-11-25 00:28:31,430 INFO    lightgbm: {'precision': 0.1676, 'recall': 0.9939, 'f1': 0.2868, 'macro_f1': 0.1927, 'fpr': 0.9481, 'pr_auc': 0.1676}
+2026-11-25 00:28:31,430 INFO [multiclass seed=2] fit xgboost (multiclass) on 1028150 rows
+2026-11-25 00:35:23,449 INFO    xgboost: {'precision': 0.9993, 'recall': 0.9999, 'f1': 0.9996, 'macro_f1': 0.9998, 'fpr': 0.0001, 'pr_auc': 1.0}
+2026-11-25 00:35:23,640 INFO done

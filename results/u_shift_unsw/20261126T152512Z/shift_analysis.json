@@ -1,0 +1,188 @@
+{
+  "0": {
+    "test": {
+      "domain_classifier_auc": 0.9272181469127182,
+      "n_per_day": 33665,
+      "psi_mean": 0.08007980517324834,
+      "n_features_psi_gt_0.25": 6,
+      "n_features": 58,
+      "psi_top10": {
+        "ackdat": 0.42444751675034975,
+        "sttl": 0.32690056648381927,
+        "dttl": 0.307078605133286,
+        "ct_state_ttl": 0.30629715366432586,
+        "dbytes": 0.27815519673461825,
+        "dload": 0.2675732853354584,
+        "tcprtt": 0.23470180639227411,
+        "dmean": 0.23250372765296068,
+        "synack": 0.22592257646459274,
+        "dpkts": 0.21453413211031536
+      }
+    }
+  },
+  "1": {
+    "test": {
+      "domain_classifier_auc": 0.9276768951799624,
+      "n_per_day": 33665,
+      "psi_mean": 0.08129774834693915,
+      "n_features_psi_gt_0.25": 6,
+      "n_features": 57,
+      "psi_top10": {
+        "ackdat": 0.42107685862503097,
+        "sttl": 0.32550348906262117,
+        "dttl": 0.30550838378181844,
+        "ct_state_ttl": 0.3040581584487324,
+        "dload": 0.2689037207144158,
+        "dbytes": 0.2612060951456353,
+        "dmean": 0.23416614246441603,
+        "tcprtt": 0.2313489453862507,
+        "synack": 0.22314003667873403,
+        "dpkts": 0.2196833338010719
+      }
+    }
+  },
+  "2": {
+    "test": {
+      "domain_classifier_auc": 0.9249507794082713,
+      "n_per_day": 33665,
+      "psi_mean": 0.08293748695026366,
+      "n_features_psi_gt_0.25": 6,
+      "n_features": 55,
+      "psi_top10": {
+        "ackdat": 0.41729814499036477,
+        "sttl": 0.32198458178909223,
+        "dttl": 0.29926462037928164,
+        "ct_state_ttl": 0.2968011207258768,
+        "dbytes": 0.2722427771936916,
+        "dload": 0.2641812424067754,
+        "tcprtt": 0.2299440601857069,
+        "dmean": 0.2239824030935908,
+        "synack": 0.22147521112697288,
+        "dpkts": 0.21008180506303648
+      }
+    }
+  },
+  "benign_categorical_shares": {
+    "proto": {
+      "tcp": {
+        "test": 0.7873,
+        "train": 0.7355,
+        "abs_change": 0.0518
+      },
+      "udp": {
+        "test": 0.2074,
+        "train": 0.2505,
+        "abs_change": 0.0431
+      },
+      "arp": {
+        "test": 0.004,
+        "train": 0.0122,
+        "abs_change": 0.0082
+      },
+      "ospf": {
+        "test": 0.0006,
+        "train": 0.0012,
+        "abs_change": 0.0006
+      },
+      "igmp": {
+        "test": 0.0007,
+        "train": 0.0003,
+        "abs_change": 0.0004
+      },
+      "icmp": {
+        "test": 0.0,
+        "train": 0.0003,
+        "abs_change": 0.0003
+      },
+      "rtp": {
+        "test": 0.0,
+        "train": 0.0,
+        "abs_change": 0.0
+      }
+    },
+    "service": {
+      "-": {
+        "test": 0.7248,
+        "train": 0.6316,
+        "abs_change": 0.0932
+      },
+      "dns": {
+        "test": 0.0888,
+        "train": 0.1409,
+        "abs_change": 0.052
+      },
+      "ftp-data": {
+        "test": 0.0282,
+        "train": 0.0492,
+        "abs_change": 0.021
+      },
+      "ssh": {
+        "test": 0.0059,
+        "train": 0.0247,
+        "abs_change": 0.0188
+      },
+      "smtp": {
+        "test": 0.0187,
+        "train": 0.0303,
+        "abs_change": 0.0116
+      },
+      "http": {
+        "test": 0.1111,
+        "train": 0.0997,
+        "abs_change": 0.0113
+      },
+      "ftp": {
+        "test": 0.0224,
+        "train": 0.0234,
+        "abs_change": 0.001
+      },
+      "pop3": {
+        "test": 0.0,
+        "train": 0.0001,
+        "abs_change": 0.0001
+      }
+    },
+    "state": {
+      "CON": {
+        "test": 0.193,
+        "train": 0.229,
+        "abs_change": 0.036
+      },
+      "INT": {
+        "test": 0.0776,
+        "train": 0.0533,
+        "abs_change": 0.0244
+      },
+      "REQ": {
+        "test": 0.0336,
+        "train": 0.0125,
+        "abs_change": 0.021
+      },
+      "FIN": {
+        "test": 0.6957,
+        "train": 0.7036,
+        "abs_change": 0.0079
+      },
+      "RST": {
+        "test": 0.0,
+        "train": 0.0014,
+        "abs_change": 0.0013
+      },
+      "ECO": {
+        "test": 0.0,
+        "train": 0.0002,
+        "abs_change": 0.0002
+      },
+      "ACC": {
+        "test": 0.0001,
+        "train": 0.0,
+        "abs_change": 0.0001
+      },
+      "PAR": {
+        "test": 0.0,
+        "train": 0.0,
+        "abs_change": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+2026-11-24 22:36:04,195 INFO run dir /home/wizzol/Desktop/IceptaML/results/anomaly_selection/20261124T213604Z
+2026-11-24 22:36:38,351 INFO isolation_forest: val recall@1%FPR=0.0072 ROC=0.8680 PR=0.3773 train=1s | val per family {'BENIGN': 0.01, 'Bot': 0.034, 'BruteForce': 0.0, 'DDoS': 0.0, 'DoS': 0.01, 'Heartbleed': 0.0, 'Infiltration': 0.667, 'PortScan': 0.12, 'WebAttack': 0.0}
+2026-11-24 22:39:29,472 INFO autoencoder: val recall@1%FPR=0.1229 ROC=0.9488 PR=0.6794 train=169s | val per family {'BENIGN': 0.01, 'Bot': 0.034, 'BruteForce': 0.001, 'DDoS': 0.19, 'DoS': 0.089, 'Heartbleed': 0.5, 'Infiltration': 1.0, 'PortScan': 0.299, 'WebAttack': 0.0}
+2026-11-24 22:44:18,138 INFO knn: val recall@1%FPR=0.7398 ROC=0.9933 PR=0.9326 train=0s | val per family {'BENIGN': 0.01, 'Bot': 0.041, 'BruteForce': 0.998, 'DDoS': 1.0, 'DoS': 0.589, 'Heartbleed': 1.0, 'Infiltration': 1.0, 'PortScan': 0.695, 'WebAttack': 0.526}
+2026-11-24 22:44:18,140 INFO SELECTED: knn

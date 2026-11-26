@@ -1,0 +1,303 @@
+{
+  "isolation_forest": {
+    "train_seconds": 1.243974334000086,
+    "peak_rss_delta_mb": 212.8515625,
+    "val": {
+      "recall_at_fpr": 0.007171834250941756,
+      "fpr": 0.009999930435266537,
+      "roc_auc": 0.8679996267348608,
+      "pr_auc": 0.3773204916407095,
+      "per_family": {
+        "BENIGN": {
+          "n": 287502,
+          "flagged_rate": 0.009999930435266537
+        },
+        "Bot": {
+          "n": 147,
+          "flagged_rate": 0.034013605442176874
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 0.0
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 0.0
+        },
+        "DoS": {
+          "n": 34273,
+          "flagged_rate": 0.01012458786800105
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 0.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 0.6666666666666666
+        },
+        "PortScan": {
+          "n": 334,
+          "flagged_rate": 0.11976047904191617
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.0
+        }
+      }
+    },
+    "test_info_only": {
+      "per_family": {
+        "BENIGN": {
+          "n": 287502,
+          "flagged_rate": 0.010532100646256374
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 0.06756756756756757
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 0.0
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 0.0
+        },
+        "DoS": {
+          "n": 34272,
+          "flagged_rate": 0.010883520074696545
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 0.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 0.5
+        },
+        "PortScan": {
+          "n": 335,
+          "flagged_rate": 0.13134328358208955
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.0
+        }
+      },
+      "roc_auc": 0.8670210560482206
+    }
+  },
+  "autoencoder": {
+    "train_seconds": 169.20790837899995,
+    "peak_rss_delta_mb": 676.38671875,
+    "val": {
+      "recall_at_fpr": 0.12288104897131266,
+      "fpr": 0.009999930435266537,
+      "roc_auc": 0.9487875163466792,
+      "pr_auc": 0.6793648539343066,
+      "per_family": {
+        "BENIGN": {
+          "n": 287502,
+          "flagged_rate": 0.009999930435266537
+        },
+        "Bot": {
+          "n": 147,
+          "flagged_rate": 0.034013605442176874
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 0.0014378145219266715
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 0.19032851511169513
+        },
+        "DoS": {
+          "n": 34273,
+          "flagged_rate": 0.08899133428646457
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 0.5
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 1.0
+        },
+        "PortScan": {
+          "n": 334,
+          "flagged_rate": 0.2994011976047904
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.0
+        }
+      }
+    },
+    "test_info_only": {
+      "per_family": {
+        "BENIGN": {
+          "n": 287502,
+          "flagged_rate": 0.01046253591279365
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 0.06756756756756757
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 0.0007189072609633358
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 0.18817345597897503
+        },
+        "DoS": {
+          "n": 34272,
+          "flagged_rate": 0.08975256769374416
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 0.8333333333333334
+        },
+        "PortScan": {
+          "n": 335,
+          "flagged_rate": 0.2746268656716418
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.0
+        }
+      },
+      "roc_auc": 0.9484706735773488
+    },
+    "epochs_run": 30,
+    "es_history": [
+      0.03748743608593941,
+      0.023664705455303192,
+      0.019993100315332413,
+      0.01499620545655489,
+      0.013128277845680714,
+      0.0123744560405612,
+      0.010991914197802544,
+      0.010251683183014393,
+      0.009487060829997063,
+      0.009076936170458794,
+      0.009529133327305317,
+      0.00826324988156557,
+      0.009638178162276745,
+      0.00807272456586361,
+      0.007474748883396387,
+      0.006692392751574516,
+      0.006571299396455288,
+      0.007128536701202393,
+      0.00603108573704958,
+      0.006008509546518326,
+      0.0056282333098351955,
+      0.005490622948855162,
+      0.00895688496530056,
+      0.005452231038361788,
+      0.005112863145768642,
+      0.005120980087667704,
+      0.006776764057576656,
+      0.0048624309711158276,
+      0.005096430890262127,
+      0.005297013558447361
+    ]
+  },
+  "knn": {
+    "train_seconds": 0.10069810599998164,
+    "peak_rss_delta_mb": 18.421875,
+    "val": {
+      "recall_at_fpr": 0.7398399014778325,
+      "fpr": 0.009999930435266537,
+      "roc_auc": 0.9932689845929658,
+      "pr_auc": 0.9326258719422909,
+      "per_family": {
+        "BENIGN": {
+          "n": 287502,
+          "flagged_rate": 0.009999930435266537
+        },
+        "Bot": {
+          "n": 147,
+          "flagged_rate": 0.04081632653061224
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 0.9978432782171099
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 34273,
+          "flagged_rate": 0.5885682607300207
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 1.0
+        },
+        "PortScan": {
+          "n": 334,
+          "flagged_rate": 0.6946107784431138
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.5263157894736842
+        }
+      }
+    },
+    "test_info_only": {
+      "per_family": {
+        "BENIGN": {
+          "n": 287502,
+          "flagged_rate": 0.010038191038671035
+        },
+        "Bot": {
+          "n": 148,
+          "flagged_rate": 0.06756756756756757
+        },
+        "BruteForce": {
+          "n": 1391,
+          "flagged_rate": 0.9978432782171099
+        },
+        "DDoS": {
+          "n": 19025,
+          "flagged_rate": 1.0
+        },
+        "DoS": {
+          "n": 34272,
+          "flagged_rate": 0.5876809056956116
+        },
+        "Heartbleed": {
+          "n": 2,
+          "flagged_rate": 1.0
+        },
+        "Infiltration": {
+          "n": 6,
+          "flagged_rate": 0.8333333333333334
+        },
+        "PortScan": {
+          "n": 335,
+          "flagged_rate": 0.6686567164179105
+        },
+        "WebAttack": {
+          "n": 38,
+          "flagged_rate": 0.47368421052631576
+        }
+      },
+      "roc_auc": 0.9932715047306412
+    }
+  },
+  "selected": "knn"
+}

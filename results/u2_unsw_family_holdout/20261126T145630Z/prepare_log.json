@@ -1,0 +1,41 @@
+{
+  "rows_raw": 257673,
+  "rows_raw_by_partition": {
+    "train": 175341,
+    "test": 82332
+  },
+  "excluded_features": [
+    "stcpb",
+    "dtcpb"
+  ],
+  "n_features": 40,
+  "label_attackcat_inconsistent": 0,
+  "dropped_duplicates": 94929,
+  "rows_final": 162744,
+  "family_counts_by_partition": {
+    "test": {
+      "BENIGN": 33831,
+      "Exploits": 7590,
+      "Fuzzers": 4810,
+      "Generic": 3418,
+      "Reconnaissance": 2469,
+      "DoS": 1694,
+      "Analysis": 438,
+      "Shellcode": 365,
+      "Backdoor": 345,
+      "Worms": 44
+    },
+    "train": {
+      "BENIGN": 51890,
+      "Exploits": 19844,
+      "Fuzzers": 16150,
+      "Reconnaissance": 7522,
+      "Generic": 4181,
+      "DoS": 3806,
+      "Analysis": 1594,
+      "Backdoor": 1535,
+      "Shellcode": 1091,
+      "Worms": 127
+    }
+  }
+}

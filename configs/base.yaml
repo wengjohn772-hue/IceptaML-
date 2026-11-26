@@ -1,0 +1,30 @@
+# Shared configuration for all CIC-IDS2017 experiments.
+dataset:
+  name: cicids2017_corrected
+  raw_dir: data/raw/cicids2017_corrected
+  cache_dir: data/interim
+
+prepare:
+  attempted_policy: benign      # benign | drop | attack  (see docs/02_dataset_audit.md)
+  deduplicate: true
+  include_port: false           # Dst Port excluded by default (shortcut-learning risk)
+  drop_negative_duration: true
+
+preprocess:
+  corr_threshold: 0.99          # fitted on training rows only
+
+seeds: [0, 1, 2]
+
+split:
+  val_frac: 0.2
+  test_frac: 0.2
+
+hybrid:
+  added_fpr: 0.01               # FPR budget the anomaly stage may add (calibrated on validation)
+  classifier: lightgbm
+  anomaly: knn                  # selected on E1 validation data (scripts/run_anomaly_selection.py)
+
+models:
+  supervised: [logreg, random_forest, lightgbm, xgboost]
+  anomaly: [isolation_forest, autoencoder, knn]
+  params: {}                    # overrides of iceptaml.models.DEFAULT_PARAMS

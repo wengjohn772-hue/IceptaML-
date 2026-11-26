@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Raw and processed data are large and re-downloadable; hashes are recorded in data/MANIFEST.json
+data/raw/**/*.zip
+data/raw/**/*.csv
+data/interim/
+data/processed/
+# Trained model binaries (results/metrics are kept)
+results/**/models/
+results/_superseded/
+# Per-flow test scores (~200 MB, regenerable by re-running the experiment); kept locally
+results/**/scores_*.parquet
+data/raw/**/*.pdf

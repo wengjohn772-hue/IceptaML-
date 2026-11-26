@@ -1,0 +1,64 @@
+{
+  "dataset": {
+    "name": "cicids2017_corrected",
+    "raw_dir": "data/raw/cicids2017_corrected",
+    "cache_dir": "data/interim"
+  },
+  "prepare": {
+    "attempted_policy": "benign",
+    "deduplicate": true,
+    "include_port": false,
+    "drop_negative_duration": true
+  },
+  "preprocess": {
+    "corr_threshold": 0.99
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "split": {
+    "val_frac": 0.2,
+    "test_frac": 0.2
+  },
+  "hybrid": {
+    "added_fpr": 0.01,
+    "classifier": "lightgbm",
+    "anomaly": "knn"
+  },
+  "models": {
+    "supervised": [
+      "logreg",
+      "random_forest",
+      "lightgbm",
+      "xgboost"
+    ],
+    "anomaly": [
+      "isolation_forest",
+      "autoencoder",
+      "knn"
+    ],
+    "params": {}
+  },
+  "supervised": [
+    "logreg",
+    "random_forest",
+    "lightgbm",
+    "xgboost"
+  ],
+  "anomaly_models": [
+    "isolation_forest",
+    "autoencoder",
+    "knn"
+  ],
+  "train_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday"
+  ],
+  "test_days": [
+    "Thursday",
+    "Friday"
+  ]
+}

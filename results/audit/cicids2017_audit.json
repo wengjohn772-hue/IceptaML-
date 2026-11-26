@@ -1,0 +1,536 @@
+{
+  "files": {
+    "Friday-WorkingHours.csv": {
+      "bytes": 282607319,
+      "sha256": "8bf5a79222d2a553b75fe1ee81cc3ddff89b87befaef52e62368fdb2e3a79def"
+    },
+    "Monday-WorkingHours.csv": {
+      "bytes": 208244807,
+      "sha256": "580bc5b3a48ccaa9b61d6936bb88adb00a6a069a02c974e946bd324bc09971bc"
+    },
+    "Thursday-WorkingHours.csv": {
+      "bytes": 187707525,
+      "sha256": "3db32a8e9a4da80aa15fd0bbf69733c8de8c6e6147fe279770eec1be6c263d65"
+    },
+    "Tuesday-WorkingHours.csv": {
+      "bytes": 178453210,
+      "sha256": "59d60eff01526b511fa575a08a9a0e241674276adf1aa07471c947f7d733e19a"
+    },
+    "Wednesday-WorkingHours.csv": {
+      "bytes": 291529516,
+      "sha256": "820446eb19713031827a1893871e30fb9da4c3b21ad5cd15d9a2ef6686a37583"
+    },
+    "dataset.zip": {
+      "bytes": 333841436,
+      "sha256": "4d535da19795d85376ae1397d161329e3b06fc47d9a5a68cd9be2cd7ecee0f2a"
+    }
+  },
+  "shape": {
+    "rows": 2100814,
+    "raw_columns": 90,
+    "numeric_feature_candidates": 78
+  },
+  "rows_per_day": {
+    "Monday": 371749,
+    "Tuesday": 322003,
+    "Wednesday": 496779,
+    "Thursday": 362368,
+    "Friday": 547915
+  },
+  "time_range_per_day": {
+    "Monday": [
+      "2017-07-03 13:55:58",
+      "2017-07-03 22:01:34"
+    ],
+    "Tuesday": [
+      "2017-07-04 13:53:44",
+      "2017-07-04 22:00:30"
+    ],
+    "Wednesday": [
+      "2017-07-05 13:42:42",
+      "2017-07-05 22:10:14"
+    ],
+    "Thursday": [
+      "2017-07-06 13:59:00",
+      "2017-07-06 22:04:36"
+    ],
+    "Friday": [
+      "2017-07-07 13:59:50",
+      "2017-07-07 22:02:40"
+    ]
+  },
+  "label_raw_counts": {
+    "BENIGN": 1657693,
+    "PortScan": 159151,
+    "DoS Hulk": 158469,
+    "DDoS": 95123,
+    "DoS GoldenEye": 7567,
+    "DoS slowloris": 4001,
+    "FTP-Patator": 3973,
+    "DoS Slowhttptest - Attempted": 3369,
+    "SSH-Patator": 2980,
+    "DoS Slowhttptest": 1742,
+    "DoS slowloris - Attempted": 1731,
+    "Bot - Attempted": 1470,
+    "Web Attack - Brute Force - Attempted": 1214,
+    "Bot": 738,
+    "Web Attack - XSS - Attempted": 652,
+    "DoS Hulk - Attempted": 593,
+    "Web Attack - Brute Force": 151,
+    "DoS GoldenEye - Attempted": 80,
+    "Infiltration": 32,
+    "Web Attack - XSS": 27,
+    "Infiltration - Attempted": 16,
+    "Web Attack - Sql Injection": 12,
+    "FTP-Patator - Attempted": 11,
+    "Heartbleed": 11,
+    "SSH-Patator - Attempted": 8
+  },
+  "family_counts_attempted_as_benign": {
+    "BENIGN": 1666837,
+    "DoS": 171779,
+    "PortScan": 159151,
+    "DDoS": 95123,
+    "BruteForce": 6953,
+    "Bot": 738,
+    "WebAttack": 190,
+    "Infiltration": 32,
+    "Heartbleed": 11
+  },
+  "attempted_total": 9144,
+  "attack_ratio_excl_attempted": 0.2065756416322435,
+  "label_by_day": {
+    "Monday": {
+      "BENIGN": 371749
+    },
+    "Tuesday": {
+      "BENIGN": 315031,
+      "FTP-Patator": 3973,
+      "SSH-Patator": 2980,
+      "FTP-Patator - Attempted": 11,
+      "SSH-Patator - Attempted": 8
+    },
+    "Wednesday": {
+      "BENIGN": 319216,
+      "DoS Hulk": 158469,
+      "DoS GoldenEye": 7567,
+      "DoS slowloris": 4001,
+      "DoS Slowhttptest - Attempted": 3369,
+      "DoS Slowhttptest": 1742,
+      "DoS slowloris - Attempted": 1731,
+      "DoS Hulk - Attempted": 593,
+      "DoS GoldenEye - Attempted": 80,
+      "Heartbleed": 11
+    },
+    "Thursday": {
+      "BENIGN": 360264,
+      "Web Attack - Brute Force - Attempted": 1214,
+      "Web Attack - XSS - Attempted": 652,
+      "Web Attack - Brute Force": 151,
+      "Infiltration": 32,
+      "Web Attack - XSS": 27,
+      "Infiltration - Attempted": 16,
+      "Web Attack - Sql Injection": 12
+    },
+    "Friday": {
+      "BENIGN": 291433,
+      "PortScan": 159151,
+      "DDoS": 95123,
+      "Bot - Attempted": 1470,
+      "Bot": 738
+    }
+  },
+  "attack_time_windows": {
+    "Bot": [
+      "2017-07-07 14:34:13",
+      "2017-07-07 16:20:40"
+    ],
+    "Bot - Attempted": [
+      "2017-07-07 16:03:14",
+      "2017-07-07 17:59:53"
+    ],
+    "DDoS": [
+      "2017-07-07 20:56:31",
+      "2017-07-07 21:16:10"
+    ],
+    "DoS GoldenEye": [
+      "2017-07-05 16:10:03",
+      "2017-07-05 16:19:49"
+    ],
+    "DoS GoldenEye - Attempted": [
+      "2017-07-05 16:10:03",
+      "2017-07-05 16:11:34"
+    ],
+    "DoS Hulk": [
+      "2017-07-05 15:43:23",
+      "2017-07-05 16:01:34"
+    ],
+    "DoS Hulk - Attempted": [
+      "2017-07-05 15:44:42",
+      "2017-07-05 16:07:21"
+    ],
+    "DoS Slowhttptest": [
+      "2017-07-05 15:15:37",
+      "2017-07-05 15:35:18"
+    ],
+    "DoS Slowhttptest - Attempted": [
+      "2017-07-05 15:15:38",
+      "2017-07-05 15:37:49"
+    ],
+    "DoS slowloris": [
+      "2017-07-05 14:48:46",
+      "2017-07-05 15:10:34"
+    ],
+    "DoS slowloris - Attempted": [
+      "2017-07-05 14:01:00",
+      "2017-07-05 15:10:11"
+    ],
+    "FTP-Patator": [
+      "2017-07-04 14:17:52",
+      "2017-07-04 15:20:13"
+    ],
+    "FTP-Patator - Attempted": [
+      "2017-07-04 14:22:57",
+      "2017-07-04 14:24:34"
+    ],
+    "Heartbleed": [
+      "2017-07-05 20:12:15",
+      "2017-07-05 20:32:18"
+    ],
+    "Infiltration": [
+      "2017-07-06 19:19:02",
+      "2017-07-06 20:44:24"
+    ],
+    "Infiltration - Attempted": [
+      "2017-07-06 19:30:21",
+      "2017-07-06 19:40:29"
+    ],
+    "PortScan": [
+      "2017-07-07 17:37:57",
+      "2017-07-07 20:23:53"
+    ],
+    "SSH-Patator": [
+      "2017-07-04 19:09:01",
+      "2017-07-04 21:04:15"
+    ],
+    "SSH-Patator - Attempted": [
+      "2017-07-04 20:09:01",
+      "2017-07-04 20:09:06"
+    ],
+    "Web Attack - Brute Force": [
+      "2017-07-06 14:15:54",
+      "2017-07-06 14:59:41"
+    ],
+    "Web Attack - Brute Force - Attempted": [
+      "2017-07-06 14:19:27",
+      "2017-07-06 15:00:10"
+    ],
+    "Web Attack - Sql Injection": [
+      "2017-07-06 15:40:07",
+      "2017-07-06 15:42:50"
+    ],
+    "Web Attack - XSS": [
+      "2017-07-06 15:15:35",
+      "2017-07-06 15:35:45"
+    ],
+    "Web Attack - XSS - Attempted": [
+      "2017-07-06 15:15:35",
+      "2017-07-06 15:35:33"
+    ]
+  },
+  "missing_values": {
+    "Flow Bytes/s": 602,
+    "Flow IAT Mean": 252,
+    "Flow IAT Std": 252,
+    "Flow IAT Max": 252,
+    "Flow IAT Min": 252
+  },
+  "infinite_values": {
+    "Flow Bytes/s": 191,
+    "Flow Packets/s": 793
+  },
+  "negative_values": {
+    "Flow Duration": 31,
+    "Flow Packets/s": 31,
+    "Flow IAT Mean": 31,
+    "Flow IAT Max": 31,
+    "Flow IAT Min": 2922
+  },
+  "rows_with_nan_or_inf": 793,
+  "identifier_missing": {
+    "Flow ID": 0,
+    "Src IP": 0,
+    "Src Port": 0,
+    "Dst IP": 0,
+    "Timestamp": 0
+  },
+  "constant_columns": [],
+  "duplicates": {
+    "exact_duplicate_rows_all_columns": 3143,
+    "duplicate_feature_vectors_excl_port": 387351,
+    "duplicate_feature_vectors_pct": 18.438138740507252,
+    "unique_feature_vectors": 1713463,
+    "feature_vectors_with_conflicting_family": 113,
+    "rows_involved_in_conflicts": 91181,
+    "conflict_rows_by_label": {
+      "PortScan": 76372,
+      "BENIGN": 14809
+    },
+    "dup_rate_by_label_pct": {
+      "BENIGN": 13.78,
+      "Bot": 0.0,
+      "Bot - Attempted": 61.16,
+      "DDoS": 0.0,
+      "DoS GoldenEye": 0.0,
+      "DoS GoldenEye - Attempted": 3.75,
+      "DoS Hulk": 0.0,
+      "DoS Hulk - Attempted": 3.37,
+      "DoS Slowhttptest": 0.63,
+      "DoS Slowhttptest - Attempted": 0.21,
+      "DoS slowloris": 10.15,
+      "DoS slowloris - Attempted": 1.56,
+      "FTP-Patator": 0.0,
+      "FTP-Patator - Attempted": 0.0,
+      "Heartbleed": 0.0,
+      "Infiltration": 0.0,
+      "Infiltration - Attempted": 0.0,
+      "PortScan": 99.02,
+      "SSH-Patator": 0.0,
+      "SSH-Patator - Attempted": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - Brute Force - Attempted": 0.0,
+      "Web Attack - Sql Injection": 0.0,
+      "Web Attack - XSS": 0.0,
+      "Web Attack - XSS - Attempted": 0.0
+    },
+    "feature_vectors_spanning_multiple_days": 48186
+  },
+  "leakage": {
+    "top_src_ip_per_family": {
+      "Bot": {
+        "192.168.10.15": 0.2981,
+        "192.168.10.9": 0.2046,
+        "192.168.10.14": 0.1883
+      },
+      "BruteForce": {
+        "172.16.0.1": 1.0
+      },
+      "DDoS": {
+        "172.16.0.1": 1.0
+      },
+      "DoS": {
+        "172.16.0.1": 1.0
+      },
+      "Heartbleed": {
+        "172.16.0.1": 1.0
+      },
+      "Infiltration": {
+        "192.168.10.8": 1.0
+      },
+      "PortScan": {
+        "172.16.0.1": 1.0
+      },
+      "WebAttack": {
+        "172.16.0.1": 1.0
+      }
+    },
+    "top_dst_ip_per_family": {
+      "Bot": {
+        "205.174.165.73": 0.9973,
+        "52.7.235.158": 0.0014,
+        "52.6.13.28": 0.0014
+      },
+      "BruteForce": {
+        "192.168.10.50": 1.0
+      },
+      "DDoS": {
+        "192.168.10.50": 1.0
+      },
+      "DoS": {
+        "192.168.10.50": 1.0
+      },
+      "Heartbleed": {
+        "192.168.10.51": 1.0
+      },
+      "Infiltration": {
+        "205.174.165.73": 1.0
+      },
+      "PortScan": {
+        "192.168.10.50": 1.0
+      },
+      "WebAttack": {
+        "192.168.10.50": 1.0
+      }
+    },
+    "top_dst_port_per_family": {
+      "Bot": {
+        "8080": 1.0
+      },
+      "BruteForce": {
+        "21": 0.5714,
+        "22": 0.4286
+      },
+      "DDoS": {
+        "80": 1.0
+      },
+      "DoS": {
+        "80": 1.0
+      },
+      "Heartbleed": {
+        "444": 1.0
+      },
+      "Infiltration": {
+        "444": 1.0
+      },
+      "PortScan": {
+        "80": 0.002,
+        "21": 0.0015,
+        "22": 0.0015
+      },
+      "WebAttack": {
+        "80": 1.0
+      }
+    },
+    "benign_share_of_attacker_src_ips": {
+      "172.16.0.1": 1233,
+      "192.168.10.8": 204086,
+      "192.168.10.9": 136485,
+      "192.168.10.14": 124870,
+      "192.168.10.15": 130126
+    }
+  },
+  "univariate_auc_top15": {
+    "RST Flag Count": 0.9154,
+    "Fwd Seg Size Min": 0.8311,
+    "FWD Init Win Bytes": 0.8162,
+    "Packet Length Min": 0.8001,
+    "Fwd Packet Length Min": 0.7996,
+    "Protocol": 0.799,
+    "Bwd Packet Length Min": 0.7973,
+    "SYN Flag Count": 0.7588,
+    "Bwd Packet Length Std": 0.7435,
+    "Dst Port": 0.734,
+    "Fwd IAT Min": 0.7263,
+    "Bwd Header Length": 0.7108,
+    "Fwd Packet Length Mean": 0.7091,
+    "Fwd Segment Size Avg": 0.7091,
+    "Fwd Header Length": 0.7046
+  },
+  "highly_correlated_pairs_gt_0.99": [
+    [
+      "Flow Duration",
+      "Fwd IAT Total",
+      0.99941
+    ],
+    [
+      "Total Fwd Packet",
+      "Total Bwd packets",
+      0.99961
+    ],
+    [
+      "Total Fwd Packet",
+      "Total Length of Bwd Packet",
+      0.99968
+    ],
+    [
+      "Total Fwd Packet",
+      "Fwd Header Length",
+      0.9995
+    ],
+    [
+      "Total Fwd Packet",
+      "Bwd Header Length",
+      0.99921
+    ],
+    [
+      "Total Fwd Packet",
+      "ACK Flag Count",
+      0.99986
+    ],
+    [
+      "Total Bwd packets",
+      "Total Length of Bwd Packet",
+      0.9997
+    ],
+    [
+      "Total Bwd packets",
+      "Fwd Header Length",
+      0.99893
+    ],
+    [
+      "Total Bwd packets",
+      "Bwd Header Length",
+      0.99967
+    ],
+    [
+      "Total Bwd packets",
+      "ACK Flag Count",
+      0.99992
+    ],
+    [
+      "Total Length of Bwd Packet",
+      "Fwd Header Length",
+      0.99903
+    ],
+    [
+      "Total Length of Bwd Packet",
+      "Bwd Header Length",
+      0.99945
+    ],
+    [
+      "Total Length of Bwd Packet",
+      "ACK Flag Count",
+      0.99978
+    ],
+    [
+      "Fwd Packet Length Mean",
+      "Fwd Segment Size Avg",
+      1.0
+    ],
+    [
+      "Bwd Packet Length Mean",
+      "Bwd Segment Size Avg",
+      1.0
+    ],
+    [
+      "Flow IAT Max",
+      "Fwd IAT Max",
+      0.99834
+    ],
+    [
+      "Flow IAT Max",
+      "Idle Max",
+      0.99834
+    ],
+    [
+      "Fwd IAT Max",
+      "Idle Max",
+      0.99668
+    ],
+    [
+      "Fwd URG Flags",
+      "URG Flag Count",
+      0.99854
+    ],
+    [
+      "Fwd Header Length",
+      "Bwd Header Length",
+      0.99914
+    ],
+    [
+      "Fwd Header Length",
+      "ACK Flag Count",
+      0.99928
+    ],
+    [
+      "Bwd Header Length",
+      "ACK Flag Count",
+      0.99957
+    ],
+    [
+      "Packet Length Mean",
+      "Average Packet Size",
+      1.0
+    ]
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "files": {
+    "UNSW_NB15_training-set.csv": {
+      "bytes": 32293018,
+      "sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa"
+    },
+    "UNSW_NB15_testing-set.csv": {
+      "bytes": 15380800,
+      "sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559"
+    }
+  },
+  "rows_by_partition": {
+    "train": 175341,
+    "test": 82332
+  },
+  "n_features": 42,
+  "family_counts": {
+    "test": {
+      "BENIGN": 37000,
+      "Generic": 18871,
+      "Exploits": 11132,
+      "Fuzzers": 6062,
+      "DoS": 4089,
+      "Reconnaissance": 3496,
+      "Analysis": 677,
+      "Backdoor": 583,
+      "Shellcode": 378,
+      "Worms": 44
+    },
+    "train": {
+      "BENIGN": 56000,
+      "Generic": 40000,
+      "Exploits": 33393,
+      "Fuzzers": 18184,
+      "DoS": 12264,
+      "Reconnaissance": 10491,
+      "Analysis": 2000,
+      "Backdoor": 1746,
+      "Shellcode": 1133,
+      "Worms": 130
+    }
+  },
+  "attack_share": {
+    "test": 0.5506000097167566,
+    "train": 0.6806223302022916
+  },
+  "label_attackcat_inconsistent": 0,
+  "missing": {},
+  "infinite": {},
+  "negative_values": {},
+  "constant_features": [],
+  "duplicates_within_partition": {
+    "test": {
+      "rows": 82332,
+      "duplicate_rows": 28386,
+      "share": 0.34477481416703104,
+      "share_by_family": {
+        "Analysis": 0.5391,
+        "BENIGN": 0.0757,
+        "Backdoor": 0.8799,
+        "DoS": 0.6784,
+        "Exploits": 0.3599,
+        "Fuzzers": 0.2752,
+        "Generic": 0.8071,
+        "Reconnaissance": 0.2938,
+        "Shellcode": 0.0026,
+        "Worms": 0.0227
+      }
+    },
+    "train": {
+      "rows": 175341,
+      "duplicate_rows": 74301,
+      "share": 0.4237514329221346,
+      "share_by_family": {
+        "Analysis": 0.729,
+        "BENIGN": 0.0747,
+        "Backdoor": 0.7062,
+        "DoS": 0.7551,
+        "Exploits": 0.4394,
+        "Fuzzers": 0.1812,
+        "Generic": 0.9019,
+        "Reconnaissance": 0.3879,
+        "Shellcode": 0.0388,
+        "Worms": 0.0692
+      }
+    }
+  },
+  "label_conflicts": {
+    "vectors": 2445,
+    "rows": 40400,
+    "rows_by_family": {
+      "Exploits": 16507,
+      "DoS": 12663,
+      "Fuzzers": 3617,
+      "Reconnaissance": 2246,
+      "Analysis": 2061,
+      "Backdoor": 1977,
+      "BENIGN": 928,
+      "Generic": 373,
+      "Worms": 15,
+      "Shellcode": 13
+    }
+  },
+  "test_rows_with_vector_in_train": {
+    "rows": 8541,
+    "share": 0.10373852208132925,
+    "share_by_family": {
+      "Analysis": 0.1846,
+      "BENIGN": 0.0398,
+      "Backdoor": 0.0069,
+      "DoS": 0.4901,
+      "Exploits": 0.1619,
+      "Fuzzers": 0.0431,
+      "Generic": 0.0913,
+      "Reconnaissance": 0.3255,
+      "Shellcode": 0.0344,
+      "Worms": 0.0
+    }
+  },
+  "single_feature_auc_top15": {
+    "sttl": 0.8334,
+    "dload": 0.8331,
+    "ct_state_ttl": 0.8289,
+    "dmean": 0.7946,
+    "dbytes": 0.7665,
+    "dpkts": 0.7646,
+    "ct_dst_sport_ltm": 0.7407,
+    "sloss": 0.7159,
+    "dloss": 0.7107,
+    "sbytes": 0.7022,
+    "spkts": 0.7006,
+    "ct_src_dport_ltm": 0.6905,
+    "swin": 0.6898,
+    "rate": 0.6881,
+    "sload": 0.6838
+  },
+  "categorical": {
+    "proto": {
+      "n_levels": 133,
+      "top_levels": {
+        "tcp": {
+          "n": 123041,
+          "attack_share": 0.4557
+        },
+        "udp": {
+          "n": 92701,
+          "attack_share": 0.7625
+        },
+        "unas": {
+          "n": 15599,
+          "attack_share": 1.0
+        },
+        "arp": {
+          "n": 3846,
+          "attack_share": 0.0
+        },
+        "ospf": {
+          "n": 3271,
+          "attack_share": 0.9688
+        },
+        "sctp": {
+          "n": 1474,
+          "attack_share": 1.0
+        },
+        "any": {
+          "n": 396,
+          "attack_share": 1.0
+        },
+        "gre": {
+          "n": 313,
+          "attack_share": 1.0
+        }
+      }
+    },
+    "service": {
+      "n_levels": 13,
+      "top_levels": {
+        "-": {
+          "n": 141321,
+          "attack_share": 0.5479
+        },
+        "dns": {
+          "n": 68661,
+          "attack_share": 0.8462
+        },
+        "http": {
+          "n": 27011,
+          "attack_share": 0.6534
+        },
+        "smtp": {
+          "n": 6909,
+          "attack_share": 0.6795
+        },
+        "ftp-data": {
+          "n": 5391,
+          "attack_share": 0.3506
+        },
+        "ftp": {
+          "n": 4980,
+          "attack_share": 0.6032
+        },
+        "pop3": {
+          "n": 1528,
+          "attack_share": 0.9974
+        },
+        "ssh": {
+          "n": 1506,
+          "attack_share": 0.01
+        }
+      }
+    },
+    "state": {
+      "n_levels": 11,
+      "top_levels": {
+        "FIN": {
+          "n": 117164,
+          "attack_share": 0.4764
+        },
+        "INT": {
+          "n": 116438,
+          "attack_share": 0.9124
+        },
+        "CON": {
+          "n": 20134,
+          "attack_share": 0.0696
+        },
+        "REQ": {
+          "n": 3833,
+          "attack_share": 0.3133
+        },
+        "RST": {
+          "n": 84,
+          "attack_share": 0.1429
+        },
+        "ECO": {
+          "n": 12,
+          "attack_share": 0.0
+        },
+        "ACC": {
+          "n": 4,
+          "attack_share": 0.5
+        },
+        "CLO": {
+          "n": 1,
+          "attack_share": 1.0
+        }
+      }
+    }
+  },
+  "sttl_top_values": {
+    "254": {
+      "n": 168792,
+      "attack_share": 0.8443
+    },
+    "31": {
+      "n": 56157,
+      "attack_share": 0.0
+    },
+    "62": {
+      "n": 28055,
+      "attack_share": 0.7756
+    },
+    "0": {
+      "n": 4210,
+      "attack_share": 0.0865
+    },
+    "64": {
+      "n": 181,
+      "attack_share": 0.0
+    },
+    "1": {
+      "n": 102,
+      "attack_share": 0.0
+    },
+    "29": {
+      "n": 52,
+      "attack_share": 0.0
+    },
+    "255": {
+      "n": 38,
+      "attack_share": 0.9474
+    }
+  }
+}
